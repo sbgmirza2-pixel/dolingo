@@ -39,7 +39,7 @@ export default function Navbar() {
         {/* Desktop Download Button */}
         <div className="hidden items-center md:flex">
           <Link
-            href="#download"
+            href="/download"
             className="flex items-center gap-2 rounded-lg bg-[#58CC02] px-5 py-2 text-sm font-extrabold text-white shadow-[0_3px_0_#46A302] transition hover:bg-[#61E002] active:translate-y-0.5 active:shadow-none"
           >
             <Download className="h-4 w-4" />
@@ -73,7 +73,7 @@ export default function Navbar() {
           </nav>
           <div className="mt-4">
             <Link
-              href="#download"
+              href="/download"
               onClick={() => setOpen(false)}
               className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#58CC02] py-2.5 text-sm font-extrabold text-white shadow-[0_3px_0_#46A302] active:translate-y-0.5 active:shadow-none"
             >

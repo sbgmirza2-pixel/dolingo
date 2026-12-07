@@ -1,101 +1,90 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import { Globe, PlayCircle, Share2, Mail } from "lucide-react";
+import { Download } from "lucide-react";
 
-const legalAndInfoLinks = [
-  { label: "About Us", href: "/about" },
-  { label: "Contact Us", href: "/contact" },
-  { label: "DMCA", href: "/dmca" },
-  { label: "Disclaimer", href: "/disclaimer" },
-];
-
-const socialLinks = [
-  { label: "Website", href: "/", icon: Globe },
-  { label: "Video Guides", href: "https://youtube.com", icon: PlayCircle },
-  { label: "Share", href: "/#download-and-install", icon: Share2 },
-  { label: "Contact", href: "/contact", icon: Mail },
-];
-
-export default function Footer() {
-  const [year, setYear] = useState("2026");
+export default function DownloadTimerBox({
+  apkUrl = "/files/duolingo-plus.apk",
+  fileName = "Duolingo-Plus-v6.84.4.apk",
+  fileSize = "68 MB",
+}) {
+  const [secondsLeft, setSecondsLeft] = useState(10);
 
   useEffect(() => {
-    setYear(String(new Date().getFullYear()));
-  }, []);
+    if (secondsLeft <= 0) return;
+
+    const timer = setInterval(() => {
+      setSecondsLeft((prev) => (prev > 0 ? prev - 1 : 0));
+    }, 1000);
+
+    return () => clearInterval(timer);
+  }, [secondsLeft]);
+
+  const progress = ((10 - secondsLeft) / 10) * 100;
+  const isReady = secondsLeft === 0;
 
   return (
-    <footer className="border-t border-slate-200/80 bg-white text-[#1E1E1C]">
-      <div className="mx-auto max-w-6xl px-4 pt-12 pb-8 sm:px-6 sm:pt-14">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
-          {/* Brand Summary */}
-          <div className="md:col-span-6 text-left">
-            <Link
-              href="/"
-              className="inline-flex items-center gap-1.5 font-display text-2xl font-bold tracking-tight text-[#1E1E1C]"
-            >
-              <span>Duolingo</span>
-              <span className="text-[#58CC02]">Plus</span>
-            </Link>
+    <div className="my-7 max-w-xl text-left">
+      {/* Outer Soft Glow + Slow Rotating Edge Border */}
+      <div className="relative inline-flex w-full overflow-hidden rounded-xl bg-slate-200/70 p-[2px] shadow-[0_0_24px_rgba(88,204,2,0.16)]">
+        {/* Slow Revolving Green Edge Highlight */}
+        <span
+          aria-hidden="true"
+          className="animate-edge-glow pointer-events-none absolute -inset-[120%] bg-[conic-gradient(from_0deg,transparent_0deg,transparent_255deg,#58CC02_305deg,#8CE83C_335deg,transparent_360deg)]"
+        />
 
-            <p className="mt-3 max-w-md text-[13.5px] leading-[1.72] text-[#5C5B58]">
-              Learn languages with short daily lessons, offline practice,
-              ad-free study tips, installation steps, and release notes for
-              Android learners.
-            </p>
-          </div>
+        {/* Inner Transparent / Frosted Glass Capsule */}
+        {!isReady ? (
+          <div className="relative w-full rounded-[10px] bg-white/80 px-5 py-4 text-[#1E1E1C] backdrop-blur-md">
+            {/* Top Label + Remaining Time */}
+            <div className="flex items-center justify-between text-[13px] font-medium">
+              <span className="font-semibold text-[#1E1E1C]">Loading...</span>
+              <span className="font-mono text-xs text-[#5C5B58]">
+                {secondsLeft}s remaining
+              </span>
+            </div>
 
-          {/* Information & Legal Links (Horizontal) + Social Icons */}
-          <div className="md:col-span-6 text-left md:flex md:flex-col md:justify-center">
-            <p className="text-[11px] font-semibold tracking-[0.14em] text-[#46A302] uppercase">
-              Information & Legal
-            </p>
+            {/* Horizontal Progress Bar Track */}
+            <div className="mt-2.5 h-5 w-full rounded-full border-2 border-[#1E1E1C]/80 bg-white/50 p-0.5">
+              <div
+                className="h-full rounded-full bg-[#58CC02] transition-all duration-1000 ease-linear"
+                style={{ width: `${progress}%` }}
+              />
+            </div>
 
-            <nav
-              aria-label="Information and legal links"
-              className="mt-3.5 flex flex-wrap items-center gap-x-6 gap-y-2.5"
-            >
-              {legalAndInfoLinks.map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  className="text-[13.5px] font-medium text-[#5C5B58] transition-colors hover:text-[#46A302]"
-                >
-                  {item.label}
-                </Link>
-              ))}
-            </nav>
-
-            <div className="mt-5 flex items-center gap-2.5">
-              {socialLinks.map((item) => {
-                const Icon = item.icon;
-                const isExternal = item.href.startsWith("http");
-
-                return (
-                  <Link
-                    key={item.label}
-                    href={item.href}
-                    aria-label={item.label}
-                    target={isExternal ? "_blank" : undefined}
-                    rel={isExternal ? "noopener noreferrer" : undefined}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-[#FAFAFA] text-[#5C5B58] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/10 hover:text-[#46A302]"
-                  >
-                    <Icon className="h-4 w-4" />
-                  </Link>
-                );
-              })}
+            {/* Bottom-Right Percentage */}
+            <div className="mt-1.5 flex justify-end">
+              <span className="font-mono text-xs font-bold tracking-wide text-[#46A302]">
+                {Math.round(progress)}%
+              </span>
             </div>
           </div>
-        </div>
+        ) : (
+          <a
+            href={apkUrl}
+            download={fileName}
+            className="group relative flex w-full items-center justify-between gap-4 rounded-[10px] bg-white/85 px-5 py-4 text-[#1E1E1C] backdrop-blur-md transition-colors hover:bg-[#FAFDF8]"
+          >
+            <div className="flex items-center gap-3">
+              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#58CC02] text-white transition-transform group-hover:scale-105">
+                <Download className="h-4 w-4 stroke-[2.5]" />
+              </span>
+              <div>
+                <p className="font-display text-[15.5px] font-bold tracking-tight text-[#1E1E1C]">
+                  Download Duolingo APK
+                </p>
+                <p className="text-[12px] text-[#5C5B58]">
+                  {fileName} • {fileSize}
+                </p>
+              </div>
+            </div>
 
-        {/* Bottom Copyright Line */}
-        <div className="mt-10 border-t border-slate-200/70 pt-6 text-left">
-          <p className="text-[12px] text-[#7A7975]">
-            © {year} Duolingo Plus Guide. All rights reserved.
-          </p>
-        </div>
+            <span className="shrink-0 rounded-lg bg-[#58CC02] px-3.5 py-2 text-[12.5px] font-bold text-white transition-colors group-hover:bg-[#46A302]">
+              Download Now
+            </span>
+          </a>
+        )}
       </div>
-    </footer>
+    </div>
   );
 }

@@ -63,7 +63,7 @@ export default function Hero() {
             className="mt-6 flex flex-wrap items-center justify-start gap-3.5"
           >
             <Link
-              href="#download"
+              href="/download"
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#58CC02] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_3px_0_#46A302] transition hover:bg-[#61E002] active:translate-y-0.5 active:shadow-none sm:text-[15px]"
             >
               <Download className="h-4 w-4" />
