@@ -94,10 +94,7 @@ export default function Footer() {
           <p className="text-[12px] text-[#7A7975]">
             © {year} Duolingo Plus Guide. All rights reserved.
           </p>
-          <p className="text-[12px] text-[#8E8D88]">
-            For informational purposes only. All trademarks belong to their
-            respective owners.
-          </p>
+         
         </div>
       </div>
     </footer>

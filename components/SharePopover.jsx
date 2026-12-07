@@ -20,7 +20,6 @@ export default function SharePopover({
     }
   }, []);
 
-  // Bahir kahin bhi click ya tap karne par ya Escape dabane par auto-close
   useEffect(() => {
     if (!open) return;
 
@@ -62,7 +61,6 @@ export default function SharePopover({
     {
       id: "copy",
       label: copied ? "Copied!" : "Copy Link",
-      sub: copied ? "Link ready" : "Get link",
       onClick: handleCopy,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#58CC02]/10 text-[#46A302]">
@@ -77,7 +75,6 @@ export default function SharePopover({
     {
       id: "whatsapp",
       label: "WhatsApp",
-      sub: "Send chat",
       href: `https://api.whatsapp.com/send?text=${encodedText}%20${encodedUrl}`,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#58CC02]/10 text-[#46A302]">
@@ -97,7 +94,6 @@ export default function SharePopover({
     {
       id: "telegram",
       label: "Telegram",
-      sub: "Share now",
       href: `https://t.me/share/url?url=${encodedUrl}&text=${encodedText}`,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#58CC02]/10 text-[#46A302]">
@@ -108,7 +104,6 @@ export default function SharePopover({
     {
       id: "reddit",
       label: "Reddit",
-      sub: "Share post",
       href: `https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedText}`,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-orange-50 text-[#FF4500]">
@@ -121,7 +116,6 @@ export default function SharePopover({
     {
       id: "x",
       label: "X (Twitter)",
-      sub: "Post tweet",
       href: `https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}`,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-slate-100 text-[#1E1E1C]">
@@ -134,7 +128,6 @@ export default function SharePopover({
     {
       id: "facebook",
       label: "Facebook",
-      sub: "Share post",
       href: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-50 text-[#1877F2]">
@@ -147,7 +140,6 @@ export default function SharePopover({
     {
       id: "email",
       label: "Email",
-      sub: "Send email",
       href: `mailto:?subject=${encodeURIComponent(title)}&body=${encodedText}%20${encodedUrl}`,
       icon: (
         <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#58CC02]/10 text-[#46A302]">
@@ -188,27 +180,13 @@ export default function SharePopover({
             animate={{ opacity: 1, x: 0, scale: 1 }}
             exit={{ opacity: 0, x: -5, scale: 0.97 }}
             transition={{ duration: 0.15 }}
-            className="absolute top-full left-0 mt-2.5 z-50 w-[270px] rounded-xl border border-slate-200/90 bg-white shadow-[0_12px_30px_-10px_rgba(15,23,42,0.14)] sm:top-1/2 sm:left-[calc(100%+12px)] sm:mt-0 sm:w-[300px] sm:-translate-y-1/2"
+            className="absolute top-full left-0 mt-2.5 z-50 w-[260px] rounded-xl border border-slate-200/90 bg-white shadow-[0_12px_30px_-10px_rgba(15,23,42,0.14)] sm:top-1/2 sm:left-[calc(100%+12px)] sm:mt-0 sm:w-[280px] sm:-translate-y-1/2"
           >
             {/* Left Pointer Arrow on Desktop */}
             <div className="hidden sm:block absolute top-1/2 -left-1.5 h-3 w-3 -translate-y-1/2 rotate-45 border-b border-l border-slate-200/90 bg-white" />
 
-            {/* Compact Header */}
-            <div className="flex items-center justify-between gap-2 px-3.5 pt-3 pb-2.5">
-              <div className="flex items-center gap-2.5">
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#F1F9E9] text-[#46A302]">
-                  <Send className="h-4 w-4 stroke-[2.1]" />
-                </div>
-                <div className="leading-tight">
-                  <h3 className="text-sm font-bold text-[#1E1E1C]">
-                    Share <span className="text-[#46A302]">{title}</span>
-                  </h3>
-                  <p className="text-[11px] font-normal text-[#5C5B58]">
-                    Spread the word &amp; help others.
-                  </p>
-                </div>
-              </div>
-
+            {/* Close Button Row */}
+            <div className="flex justify-end px-2.5 pt-2">
               <button
                 type="button"
                 onClick={() => setOpen(false)}
@@ -219,11 +197,11 @@ export default function SharePopover({
               </button>
             </div>
 
-            {/* Compact 3-Column Grid */}
+            {/* Compact 3-Column Grid (Icons + Labels Only) */}
             <div className="grid grid-cols-3 gap-1.5 px-3 pb-3">
               {shareOptions.map((item) => {
                 const cardClasses =
-                  "flex flex-col items-center justify-center rounded-lg border border-slate-100 bg-white px-1.5 py-2 text-center transition hover:border-[#58CC02]/40 hover:bg-[#F9FCF6] active:scale-[0.98]";
+                  "flex flex-col items-center justify-center rounded-lg border border-slate-100 bg-white px-1.5 py-2.5 text-center transition hover:border-[#58CC02]/40 hover:bg-[#F9FCF6] active:scale-[0.98]";
 
                 if (item.href) {
                   return (
@@ -237,9 +215,6 @@ export default function SharePopover({
                       {item.icon}
                       <span className="mt-1.5 text-[11px] font-semibold leading-tight text-[#1E1E1C]">
                         {item.label}
-                      </span>
-                      <span className="text-[9.5px] font-normal text-[#7A7975]">
-                        {item.sub}
                       </span>
                     </a>
                   );
@@ -255,9 +230,6 @@ export default function SharePopover({
                     {item.icon}
                     <span className="mt-1.5 text-[11px] font-semibold leading-tight text-[#1E1E1C]">
                       {item.label}
-                    </span>
-                    <span className="text-[9.5px] font-normal text-[#7A7975]">
-                      {item.sub}
                     </span>
                   </button>
                 );
