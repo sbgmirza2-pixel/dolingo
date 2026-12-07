@@ -4,3 +4,17 @@
   --font-sans: var(--font-sans), sans-serif;
   --font-display: var(--font-display), serif;
 }
+
+
+@keyframes spin-glow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-edge-glow {
+  animation: spin-glow 6s linear infinite;
+}

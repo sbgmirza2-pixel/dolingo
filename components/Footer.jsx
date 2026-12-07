@@ -46,44 +46,45 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Information & Legal Pages + Social Icons */}
-          <div className="md:col-span-6 text-left md:flex md:flex-col md:items-end">
-            <div className="w-full md:max-w-xs">
-              <p className="text-[11px] font-semibold tracking-[0.14em] text-[#46A302] uppercase">
-                Information & Legal
-              </p>
-              <ul className="mt-4 space-y-2.5">
-                {legalAndInfoLinks.map((item) => (
-                  <li key={item.label}>
-                    <Link
-                      href={item.href}
-                      className="text-[13.5px] font-medium text-[#5C5B58] transition-colors hover:text-[#46A302]"
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+          {/* Information & Legal Links (Horizontal) + Social Icons */}
+          <div className="md:col-span-6 text-left md:flex md:flex-col md:justify-center">
+            <p className="text-[11px] font-semibold tracking-[0.14em] text-[#46A302] uppercase">
+              Information & Legal
+            </p>
 
-              <div className="mt-5 flex items-center gap-2.5">
-                {socialLinks.map((item) => {
-                  const Icon = item.icon;
-                  const isExternal = item.href.startsWith("http");
+            <nav
+              aria-label="Information and legal links"
+              className="mt-3.5 flex flex-wrap items-center gap-x-6 gap-y-2.5"
+            >
+              {legalAndInfoLinks.map((item) => (
+                <Link
+                  key={item.label}
+                  href={item.href}
+                  className="text-[13.5px] font-medium text-[#5C5B58] transition-colors hover:text-[#46A302]"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
 
-                  return (
-                    <Link
-                      key={item.label}
-                      href={item.href}
-                      aria-label={item.label}
-                      target={isExternal ? "_blank" : undefined}
-                      rel={isExternal ? "noopener noreferrer" : undefined}
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-[#FAFAFA] text-[#5C5B58] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/10 hover:text-[#46A302]"
-                    >
-                      <Icon className="h-4 w-4" />
-                    </Link>
-                  );
-                })}
-              </div>
+            <div className="mt-5 flex items-center gap-2.5">
+              {socialLinks.map((item) => {
+                const Icon = item.icon;
+                const isExternal = item.href.startsWith("http");
+
+                return (
+                  <Link
+                    key={item.label}
+                    href={item.href}
+                    aria-label={item.label}
+                    target={isExternal ? "_blank" : undefined}
+                    rel={isExternal ? "noopener noreferrer" : undefined}
+                    className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-[#FAFAFA] text-[#5C5B58] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/10 hover:text-[#46A302]"
+                  >
+                    <Icon className="h-4 w-4" />
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </div>
