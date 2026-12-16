@@ -3,10 +3,14 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { Download, Menu, X } from "lucide-react";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+
+  const isBlogsActive = pathname === "/blogs" || pathname.startsWith("/blogs/");
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white backdrop-blur-md">
@@ -25,13 +29,30 @@ export default function Navbar() {
 
         {/* Desktop Links */}
         <nav className="hidden items-center gap-8 text-sm font-bold text-slate-600 md:flex">
-          <Link href="/" className="transition hover:text-slate-900">
+          <Link
+            href="/"
+            className={`transition hover:text-slate-900 ${
+              pathname === "/" ? "text-[#46A302]" : ""
+            }`}
+          >
             Home
           </Link>
-          <Link href="/blogs" className="transition hover:text-slate-900">
+          <Link
+            href="/blogs"
+            className={`transition hover:text-slate-900 ${
+              isBlogsActive
+                ? "border-b-2 border-[#58CC02] pb-0.5 text-[#46A302]"
+                : ""
+            }`}
+          >
             Blogs
           </Link>
-          <Link href="/faqs" className="transition hover:text-slate-900">
+          <Link
+            href="/faqs"
+            className={`transition hover:text-slate-900 ${
+              pathname === "/faqs" ? "text-[#46A302]" : ""
+            }`}
+          >
             FAQs
           </Link>
         </nav>
@@ -61,13 +82,25 @@ export default function Navbar() {
       {open && (
         <div className="border-t border-slate-200 bg-white px-4 py-4 md:hidden">
           <nav className="flex flex-col gap-3 text-sm font-bold text-slate-700">
-            <Link href="/" onClick={() => setOpen(false)}>
+            <Link
+              href="/"
+              onClick={() => setOpen(false)}
+              className={pathname === "/" ? "text-[#46A302]" : ""}
+            >
               Home
             </Link>
-            <Link href="/blogs" onClick={() => setOpen(false)}>
+            <Link
+              href="/blogs"
+              onClick={() => setOpen(false)}
+              className={isBlogsActive ? "text-[#46A302]" : ""}
+            >
               Blogs
             </Link>
-            <Link href="/faqs" onClick={() => setOpen(false)}>
+            <Link
+              href="/faqs"
+              onClick={() => setOpen(false)}
+              className={pathname === "/faqs" ? "text-[#46A302]" : ""}
+            >
               FAQs
             </Link>
           </nav>
