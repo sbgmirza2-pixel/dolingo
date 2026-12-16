@@ -13,7 +13,6 @@ const screenshots = [
   { src: "/screenshot%206.webp", alt: "screenshot 6" },
   { src: "/screenshot%207.webp", alt: "screenshot 7" },
   { src: "/screenshot%208.webp", alt: "screenshot 8" },
- 
 ];
 
 export default function ScreenshotsSection() {
@@ -49,6 +48,13 @@ export default function ScreenshotsSection() {
           background: #46a302;
         }
       `}</style>
+
+      <div className="mb-6 flex items-center gap-3 text-left">
+        <span className="h-6 w-1 rounded-full bg-[#58CC02]" />
+        <h2 className="font-display text-2xl font-bold tracking-tight text-[#1E1E1C] sm:text-3xl">
+          Screen<span className="text-[#58CC02]">shots</span>
+        </h2>
+      </div>
 
       <div className="relative">
         <button

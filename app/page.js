@@ -5,6 +5,7 @@ import KeyFeaturesSection from "../components/KeyFeaturesSection";
 import ScreenshotsSection from "../components/ScreenshotsSection";
 import InstallGuideSection from "../components/InstallGuideSection";
 import HowToUseSection from "../components/HowToUseSection";
+import AppInformation from "../components/AppInformation";
 import WhatsNewSection from "../components/WhatsNewSection";
 import ConclusionSection from "../components/ConclusionSection";
 import FaqSection from "../components/FaqSection";
@@ -16,9 +17,11 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <AppInformation />
+        <ScreenshotsSection />
         <WhatIsApkSection />
         <KeyFeaturesSection />
-        <ScreenshotsSection />
+        
         <InstallGuideSection />
         <HowToUseSection />
         

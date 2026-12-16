@@ -37,9 +37,7 @@ export default function BlogsPage() {
 
               <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                 <div className="flex items-center justify-between gap-3">
-                  <span className="text-xs font-extrabold tracking-wider text-[#46A302]">
-                    #{String(idx + 1).padStart(2, "0")}
-                  </span>
+                  
                   <span className="h-2 w-2 rounded-full bg-[#58CC02]/40 transition group-hover:scale-125 group-hover:bg-[#58CC02]" />
                 </div>
 

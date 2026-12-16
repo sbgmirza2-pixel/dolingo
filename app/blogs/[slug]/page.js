@@ -56,9 +56,14 @@ async function ResolvedBlogArticle({ paramsPromise }) {
 
           return (
             <section key={section.heading}>
-              <h2 className="font-display text-xl font-bold tracking-tight text-[#1E1E1C] sm:text-2xl">
-                {section.heading}
-              </h2>
+              <div className="inline-block">
+                <h2 className="font-display text-xl font-bold tracking-tight text-[#1E1E1C] sm:text-2xl">
+                  {section.heading}
+                </h2>
+                <div className="mt-2 h-0.5 w-full bg-slate-200/80">
+                  <div className="h-0.5 w-14 bg-[#58CC02]" />
+                </div>
+              </div>
 
               {section.paragraphs?.map((para, idx) => (
                 <p
@@ -100,29 +105,48 @@ async function ResolvedBlogArticle({ paramsPromise }) {
               )}
 
               {section.bullets?.length > 0 && (
-                <ul className="mt-4 space-y-2 rounded-lg border border-slate-200/80 bg-[#FAFAFA] p-5 text-[13.5px] leading-[1.7] text-[#3E433B]">
-                  {section.bullets.map((bullet, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#58CC02]" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
+                <div className="relative mt-5 space-y-4">
+                  {section.bullets.map((bullet, idx) => {
+                    const isLast = idx === section.bullets.length - 1;
+                    return (
+                      <div
+                        key={idx}
+                        className="relative flex items-start gap-4"
+                      >
+                        {!isLast && (
+                          <span
+                            aria-hidden="true"
+                            className="absolute top-7 left-3.5 h-[calc(100%+4px)] w-px bg-slate-200/90"
+                          />
+                        )}
+                        <span className="relative z-10 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-slate-200 bg-[#FAFAFA] text-xs font-medium text-[#5C5B58]">
+                          {idx + 1}
+                        </span>
+                        <p className="pt-0.5 text-[14px] leading-[1.72] text-[#3E433B]">
+                          {bullet}
+                        </p>
+                      </div>
+                    );
+                  })}
+                </div>
               )}
 
               {section.items?.length > 0 && (
-                <div className="mt-4 space-y-4">
+                <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
                   {section.items.map((item) => (
                     <div
                       key={item.title}
-                      className="rounded-lg border border-slate-200/80 bg-[#FAFAFA] p-5"
+                      className="group relative flex overflow-hidden rounded-lg border border-[#58CC02]/35 bg-white/85 ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
                     >
-                      <h3 className="font-display text-[16px] font-bold text-[#1E1E1C]">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1.5 text-[13.5px] leading-[1.72] text-[#5C5B58]">
-                        {item.text}
-                      </p>
+                      <div className="w-1.5 shrink-0 bg-[#58CC02]/45 transition-colors group-hover:bg-[#58CC02]" />
+                      <div className="flex flex-1 flex-col justify-between p-5">
+                        <h3 className="font-display text-[16px] font-bold leading-snug text-[#1E1E1C] transition-colors group-hover:text-[#46A302]">
+                          {item.title}
+                        </h3>
+                        <p className="mt-2 text-[13.5px] leading-[1.72] text-[#5C5B58]">
+                          {item.text}
+                        </p>
+                      </div>
                     </div>
                   ))}
                 </div>

@@ -7,8 +7,17 @@ import { Globe, PlayCircle, Share2, Mail } from "lucide-react";
 const legalAndInfoLinks = [
   { label: "About Us", href: "/about" },
   { label: "Contact Us", href: "/contact" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Terms and Conditions", href: "/terms" },
   { label: "DMCA", href: "/dmca" },
   { label: "Disclaimer", href: "/disclaimer" },
+];
+
+const languageLinks = [
+  { label: "العربية", href: "/ar" },
+  { label: "Español", href: "/es" },
+  { label: "Bahasa Indonesia", href: "/id" },
+  { label: "Português", href: "/pt" },
 ];
 
 const socialLinks = [
@@ -30,7 +39,7 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-4 pt-12 pb-8 sm:px-6 sm:pt-14">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
           {/* Brand Summary */}
-          <div className="md:col-span-6 text-left">
+          <div className="text-left md:col-span-5">
             <Link
               href="/"
               className="inline-flex items-center gap-1.5 font-display text-2xl font-bold tracking-tight text-[#1E1E1C]"
@@ -46,8 +55,8 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Information & Legal Links (Horizontal) + Social Icons */}
-          <div className="md:col-span-6 text-left md:flex md:flex-col md:justify-center">
+          {/* Information & Legal Links + Languages + Social Icons */}
+          <div className="text-left md:col-span-7 md:flex md:flex-col md:justify-center">
             <p className="text-[11px] font-semibold tracking-[0.14em] text-[#46A302] uppercase">
               Information & Legal
             </p>
@@ -66,6 +75,26 @@ export default function Footer() {
                 </Link>
               ))}
             </nav>
+
+            {/* Other Languages Row */}
+            <div className="mt-5 flex flex-wrap items-center gap-2.5">
+              <span className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#5C5B58]">
+                <Globe className="h-4 w-4 text-[#46A302]" />
+                <span>Other languages</span>
+              </span>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {languageLinks.map((lang) => (
+                  <Link
+                    key={lang.label}
+                    href={lang.href}
+                    className="rounded-lg border border-[#58CC02]/35 bg-[#F4FBEF]/65 px-3 py-1 text-[12.5px] font-semibold text-[#1E1E1C] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/12 hover:text-[#46A302]"
+                  >
+                    {lang.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
 
             <div className="mt-5 flex items-center gap-2.5">
               {socialLinks.map((item) => {
@@ -89,12 +118,11 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Copyright & Disclaimer Line */}
+        {/* Bottom Copyright Line */}
         <div className="mt-10 flex flex-col gap-2 border-t border-slate-200/70 pt-6 text-left sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[12px] text-[#7A7975]">
             © {year} Duolingo Plus Guide. All rights reserved.
           </p>
-         
         </div>
       </div>
     </footer>
