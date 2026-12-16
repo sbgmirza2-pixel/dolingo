@@ -45,8 +45,7 @@ export default function ConclusionSection() {
             <p className="mt-4 text-[13.5px] font-normal leading-[1.72] text-[#5C5B58] sm:text-[14px]">
               A few minutes each day can also help you learn more over time.
               Download and choose the language you want or start your first
-              lesson with the <span className="font-semibold text-[#1E1E1C]">Duolingo Plus</span>{" "}
-              app today.
+              lesson with the Duolingo Plus
             </p>
           </motion.div>
         </div>

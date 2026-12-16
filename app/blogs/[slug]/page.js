@@ -1,0 +1,229 @@
+import { Suspense } from "react";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
+import Navbar from "../../../components/Navbar";
+import Footer from "../../../components/Footer";
+import { blogs, getBlogBySlug } from "../../../data/blogs";
+
+export function generateStaticParams() {
+  return blogs.map((post) => ({ slug: post.slug }));
+}
+
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const post = getBlogBySlug(slug);
+
+  if (!post) {
+    return { title: "Article Not Found" };
+  }
+
+  return {
+    title: `${post.title} | Duolingo Plus Guide`,
+    description: post.excerpt,
+  };
+}
+
+function BlogArticleContent({ paramsPromise }) {
+  return <ResolvedBlogArticle paramsPromise={paramsPromise} />;
+}
+
+async function ResolvedBlogArticle({ paramsPromise }) {
+  const { slug } = await paramsPromise;
+  const post = getBlogBySlug(slug);
+
+  if (!post) {
+    notFound();
+  }
+
+  return (
+    <article className="mt-6 text-left">
+      <h1 className="font-display text-3xl font-bold tracking-tight text-[#1E1E1C] sm:text-4xl">
+        {post.title}
+      </h1>
+
+      <p className="mt-4 text-[14.5px] leading-[1.75] text-[#5C5B58]">
+        {post.excerpt}
+      </p>
+
+      <div className="mt-8 space-y-9 border-t border-slate-200/80 pt-8">
+        {post.sections.map((section) => {
+          const imgs = section.images?.length
+            ? section.images
+            : section.image
+            ? [section.image]
+            : [];
+
+          return (
+            <section key={section.heading}>
+              <h2 className="font-display text-xl font-bold tracking-tight text-[#1E1E1C] sm:text-2xl">
+                {section.heading}
+              </h2>
+
+              {section.paragraphs?.map((para, idx) => (
+                <p
+                  key={idx}
+                  className="mt-3 text-[14px] leading-[1.75] text-[#5C5B58]"
+                >
+                  {para}
+                </p>
+              ))}
+
+              {imgs.length > 0 && (
+                <div
+                  className={`mt-5 ${
+                    imgs.length > 1
+                      ? "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                      : ""
+                  }`}
+                >
+                  {imgs.map((img, i) => (
+                    <figure
+                      key={i}
+                      className={`flex flex-col justify-between rounded-xl border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15 ${
+                        imgs.length === 1 ? "mx-auto max-w-sm" : ""
+                      }`}
+                    >
+                      <img
+                        src={img.src}
+                        alt={img.alt}
+                        className="mx-auto max-h-[500px] w-full rounded-lg object-contain"
+                      />
+                      {img.alt && (
+                        <figcaption className="mt-2.5 border-t border-[#58CC02]/15 pt-2 text-center text-[12px] font-medium text-[#1E1E1C]">
+                          {img.alt}
+                        </figcaption>
+                      )}
+                    </figure>
+                  ))}
+                </div>
+              )}
+
+              {section.bullets?.length > 0 && (
+                <ul className="mt-4 space-y-2 rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5 text-[13.5px] leading-[1.7] text-[#3E433B]">
+                  {section.bullets.map((bullet, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#58CC02]" />
+                      <span>{bullet}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              {section.items?.length > 0 && (
+                <div className="mt-4 space-y-4">
+                  {section.items.map((item) => (
+                    <div
+                      key={item.title}
+                      className="rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5"
+                    >
+                      <h3 className="font-display text-[16px] font-bold text-[#1E1E1C]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1.5 text-[13.5px] leading-[1.72] text-[#5C5B58]">
+                        {item.text}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {section.table && (
+                <div className="mt-5 overflow-x-auto rounded-xl border border-slate-200/90">
+                  <table className="w-full border-collapse text-left text-[13px]">
+                    <thead className="bg-[#F4FBEF] text-[#1E1E1C]">
+                      <tr>
+                        {section.table.headers.map((header) => (
+                          <th
+                            key={header}
+                            className="border-b border-slate-200 px-4 py-3 font-bold"
+                          >
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-200/70 bg-white text-[#5C5B58]">
+                      {section.table.rows.map((row, rIdx) => (
+                        <tr key={rIdx}>
+                          {row.map((cell, cIdx) => (
+                            <td
+                              key={cIdx}
+                              className={`px-4 py-3 ${
+                                cIdx === 0 ? "font-semibold text-[#1E1E1C]" : ""
+                              }`}
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </section>
+          );
+        })}
+
+        {post.faqs?.length > 0 && (
+          <section className="border-t border-slate-200/80 pt-8">
+            <h2 className="font-display text-xl font-bold tracking-tight text-[#1E1E1C] sm:text-2xl">
+              Frequently Asked Questions
+            </h2>
+            <div className="mt-4 space-y-4">
+              {post.faqs.map((faq) => (
+                <div
+                  key={faq.q}
+                  className="rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5"
+                >
+                  <h3 className="font-display text-[15.5px] font-bold text-[#1E1E1C]">
+                    {faq.q}
+                  </h3>
+                  <p className="mt-1.5 text-[13.5px] leading-[1.72] text-[#5C5B58]">
+                    {faq.a}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+    </article>
+  );
+}
+
+function ArticleSkeleton() {
+  return (
+    <div className="mt-6 animate-pulse space-y-4 text-left">
+      <div className="h-9 w-3/4 rounded bg-slate-200/80" />
+      <div className="h-4 w-full rounded bg-slate-200/70" />
+      <div className="h-4 w-5/6 rounded bg-slate-200/70" />
+      <div className="mt-8 h-48 w-full rounded-xl bg-slate-100" />
+    </div>
+  );
+}
+
+export default function BlogPostPage({ params }) {
+  return (
+    <div className="min-h-screen bg-white text-[#1E1E1C]">
+      <Navbar />
+
+      <main className="mx-auto max-w-4xl px-4 pt-10 pb-16 sm:px-6 sm:pt-12">
+        <Link
+          href="/blogs"
+          className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#5C5B58] transition-colors hover:text-[#46A302]"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          <span>Back to Blogs</span>
+        </Link>
+
+        <Suspense fallback={<ArticleSkeleton />}>
+          <BlogArticleContent paramsPromise={params} />
+        </Suspense>
+      </main>
+
+      <Footer />
+    </div>
+  );
+}
