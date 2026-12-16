@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import { blogs } from "../../data/blogs";
@@ -7,7 +6,7 @@ import { blogs } from "../../data/blogs";
 export const metadata = {
   title: "Duolingo Guides & Blogs | Duolingo Plus Guide",
   description:
-    "Explore guides on Duolingo Hearts, Practice Hub, Super Duolingo, MOD APK limitations, Streaks, XP, Leaderboards, and Android APK installation.",
+    "Explore helpful guides about Duolingo features, Hearts, Super plans, and learning tools. Get practical tips, MOD APK information, Android installation steps, and solutions to common problems.",
 };
 
 export default function BlogsPage() {
@@ -21,42 +20,38 @@ export default function BlogsPage() {
             Duolingo <span className="text-[#58CC02]">Blogs &amp; Guides</span>
           </h1>
           <p className="mt-3 text-[14px] leading-[1.72] text-[#5C5B58]">
-            Guides covering Duolingo features, plans, learning tips, and
-            Android APK installation and troubleshooting.
+            Explore helpful guides about Duolingo features, Hearts, Super plans,
+            and learning tools. Get practical tips, MOD APK information, Android
+            installation steps, and solutions to common problems.
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {blogs.map((post) => (
-            <article
+        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+          {blogs.map((post, idx) => (
+            <Link
               key={post.slug}
-              className="flex flex-col justify-between rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-6 text-left transition hover:border-[#58CC02]/60 hover:bg-white"
+              href={`/blogs/${post.slug}`}
+              className="group relative flex overflow-hidden rounded-lg border border-[#58CC02]/35 bg-white/85 text-left ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
             >
-              <div>
-                <h2 className="font-display text-lg font-bold leading-snug text-[#1E1E1C]">
-                  <Link
-                    href={`/blogs/${post.slug}`}
-                    className="transition-colors hover:text-[#46A302]"
-                  >
-                    {post.title}
-                  </Link>
+              <div className="w-1.5 shrink-0 bg-[#58CC02]/45 transition-colors group-hover:bg-[#58CC02]" />
+
+              <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-xs font-extrabold tracking-wider text-[#46A302]">
+                    #{String(idx + 1).padStart(2, "0")}
+                  </span>
+                  <span className="h-2 w-2 rounded-full bg-[#58CC02]/40 transition group-hover:scale-125 group-hover:bg-[#58CC02]" />
+                </div>
+
+                <h2 className="mt-3 font-display text-lg font-bold leading-snug text-[#1E1E1C] transition-colors group-hover:text-[#46A302]">
+                  {post.title}
                 </h2>
 
-                <p className="mt-2.5 text-[13.5px] leading-[1.7] text-[#5C5B58]">
+                <p className="mt-2 text-[13.5px] leading-[1.7] text-[#5C5B58]">
                   {post.excerpt}
                 </p>
               </div>
-
-              <div className="mt-5 border-t border-slate-200/70 pt-4">
-                <Link
-                  href={`/blogs/${post.slug}`}
-                  className="inline-flex items-center gap-1.5 text-[13px] font-bold text-[#46A302] transition-colors hover:text-[#1E1E1C]"
-                >
-                  <span>Read Article</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </Link>
-              </div>
-            </article>
+            </Link>
           ))}
         </div>
       </main>
