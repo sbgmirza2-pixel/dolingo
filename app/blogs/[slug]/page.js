@@ -80,14 +80,14 @@ async function ResolvedBlogArticle({ paramsPromise }) {
                   {imgs.map((img, i) => (
                     <figure
                       key={i}
-                      className={`flex flex-col justify-between rounded-xl border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15 ${
+                      className={`flex flex-col justify-between rounded-lg border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15 ${
                         imgs.length === 1 ? "mx-auto max-w-sm" : ""
                       }`}
                     >
                       <img
                         src={img.src}
                         alt={img.alt}
-                        className="mx-auto max-h-[500px] w-full rounded-lg object-contain"
+                        className="mx-auto max-h-[500px] w-full rounded-md object-contain"
                       />
                       {img.alt && (
                         <figcaption className="mt-2.5 border-t border-[#58CC02]/15 pt-2 text-center text-[12px] font-medium text-[#1E1E1C]">
@@ -100,7 +100,7 @@ async function ResolvedBlogArticle({ paramsPromise }) {
               )}
 
               {section.bullets?.length > 0 && (
-                <ul className="mt-4 space-y-2 rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5 text-[13.5px] leading-[1.7] text-[#3E433B]">
+                <ul className="mt-4 space-y-2 rounded-lg border border-slate-200/80 bg-[#FAFAFA] p-5 text-[13.5px] leading-[1.7] text-[#3E433B]">
                   {section.bullets.map((bullet, idx) => (
                     <li key={idx} className="flex items-start gap-2.5">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#58CC02]" />
@@ -115,7 +115,7 @@ async function ResolvedBlogArticle({ paramsPromise }) {
                   {section.items.map((item) => (
                     <div
                       key={item.title}
-                      className="rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5"
+                      className="rounded-lg border border-slate-200/80 bg-[#FAFAFA] p-5"
                     >
                       <h3 className="font-display text-[16px] font-bold text-[#1E1E1C]">
                         {item.title}
@@ -129,7 +129,7 @@ async function ResolvedBlogArticle({ paramsPromise }) {
               )}
 
               {section.table && (
-                <div className="mt-5 overflow-x-auto rounded-xl border border-slate-200/90">
+                <div className="mt-5 overflow-x-auto rounded-lg border border-slate-200/90">
                   <table className="w-full border-collapse text-left text-[13px]">
                     <thead className="bg-[#F4FBEF] text-[#1E1E1C]">
                       <tr>
@@ -169,20 +169,27 @@ async function ResolvedBlogArticle({ paramsPromise }) {
         {post.faqs?.length > 0 && (
           <section className="border-t border-slate-200/80 pt-8">
             <h2 className="font-display text-xl font-bold tracking-tight text-[#1E1E1C] sm:text-2xl">
-              Frequently Asked Questions
+              Frequently Asked <span className="text-[#58CC02]">Questions</span>
             </h2>
-            <div className="mt-4 space-y-4">
-              {post.faqs.map((faq) => (
+            <div className="mt-5 space-y-3.5">
+              {post.faqs.map((faq, idx) => (
                 <div
                   key={faq.q}
-                  className="rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5"
+                  className="rounded-lg border border-[#58CC02]/35 bg-white/85 p-5 ring-1 ring-[#58CC02]/15 backdrop-blur-md transition hover:border-[#58CC02]/65 hover:bg-white"
                 >
-                  <h3 className="font-display text-[15.5px] font-bold text-[#1E1E1C]">
-                    {faq.q}
-                  </h3>
-                  <p className="mt-1.5 text-[13.5px] leading-[1.72] text-[#5C5B58]">
-                    {faq.a}
-                  </p>
+                  <div className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#58CC02]/15 text-xs font-extrabold text-[#46A302]">
+                      {idx + 1}
+                    </span>
+                    <div>
+                      <h3 className="font-display text-[15.5px] font-bold text-[#1E1E1C]">
+                        {faq.q}
+                      </h3>
+                      <p className="mt-1.5 text-[13.5px] leading-[1.72] text-[#5C5B58]">
+                        {faq.a}
+                      </p>
+                    </div>
+                  </div>
                 </div>
               ))}
             </div>
@@ -199,7 +206,7 @@ function ArticleSkeleton() {
       <div className="h-9 w-3/4 rounded bg-slate-200/80" />
       <div className="h-4 w-full rounded bg-slate-200/70" />
       <div className="h-4 w-5/6 rounded bg-slate-200/70" />
-      <div className="mt-8 h-48 w-full rounded-xl bg-slate-100" />
+      <div className="mt-8 h-48 w-full rounded-lg bg-slate-100" />
     </div>
   );
 }
