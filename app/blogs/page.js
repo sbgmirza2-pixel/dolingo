@@ -27,27 +27,28 @@ export default function BlogsPage() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
-          {blogs.map((post, idx) => (
+          {blogs.map((post) => (
             <Link
               key={post.slug}
               href={`/blogs/${post.slug}`}
-              className="group relative flex overflow-hidden rounded-lg border border-[#58CC02]/35 bg-white/85 text-left ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
+              className="group relative flex h-full min-h-[210px] overflow-hidden rounded-lg border border-[#58CC02]/35 bg-white/85 text-left ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
             >
               <div className="w-1.5 shrink-0 bg-[#58CC02]/45 transition-colors group-hover:bg-[#58CC02]" />
 
               <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
-                <div className="flex items-center justify-between gap-3">
-                  
-                  <span className="h-2 w-2 rounded-full bg-[#58CC02]/40 transition group-hover:scale-125 group-hover:bg-[#58CC02]" />
+                <div>
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="h-2 w-2 rounded-full bg-[#58CC02]/40 transition group-hover:scale-125 group-hover:bg-[#58CC02]" />
+                  </div>
+
+                  <h2 className="mt-3 font-display text-lg font-bold leading-snug text-[#1E1E1C] transition-colors group-hover:text-[#46A302]">
+                    {post.title}
+                  </h2>
+
+                  <p className="mt-2 text-[13.5px] leading-[1.7] text-[#5C5B58]">
+                    {post.excerpt}
+                  </p>
                 </div>
-
-                <h2 className="mt-3 font-display text-lg font-bold leading-snug text-[#1E1E1C] transition-colors group-hover:text-[#46A302]">
-                  {post.title}
-                </h2>
-
-                <p className="mt-2 text-[13.5px] leading-[1.7] text-[#5C5B58]">
-                  {post.excerpt}
-                </p>
               </div>
             </Link>
           ))}

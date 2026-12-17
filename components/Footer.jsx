@@ -35,10 +35,10 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer className="border-t border-slate-200/80 bg-white text-[#1E1E1C]">
+    <footer className="border-t border-slate-200/80 bg-[#FAFAFA]/60 text-[#1E1E1C]">
       <div className="mx-auto max-w-6xl px-4 pt-12 pb-8 sm:px-6 sm:pt-14">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
-          {/* Brand Summary */}
+          {/* Brand Summary & Social Icons */}
           <div className="text-left md:col-span-5">
             <Link
               href="/"
@@ -48,53 +48,11 @@ export default function Footer() {
               <span className="text-[#58CC02]">Plus</span>
             </Link>
 
-            <p className="mt-3 max-w-md text-[13.5px] leading-[1.72] text-[#5C5B58]">
+            <p className="mt-3 max-w-sm text-[13.5px] leading-[1.72] text-[#5C5B58]">
               Learn languages with short daily lessons, offline practice,
               ad-free study tips, installation steps, and release notes for
               Android learners.
             </p>
-          </div>
-
-          {/* Information & Legal Links + Languages + Social Icons */}
-          <div className="text-left md:col-span-7 md:flex md:flex-col md:justify-center">
-            <p className="text-[11px] font-semibold tracking-[0.14em] text-[#46A302] uppercase">
-              Information & Legal
-            </p>
-
-            <nav
-              aria-label="Information and legal links"
-              className="mt-3.5 flex flex-wrap items-center gap-x-6 gap-y-2.5"
-            >
-              {legalAndInfoLinks.map((item) => (
-                <Link
-                  key={item.label}
-                  href={item.href}
-                  className="text-[13.5px] font-medium text-[#5C5B58] transition-colors hover:text-[#46A302]"
-                >
-                  {item.label}
-                </Link>
-              ))}
-            </nav>
-
-            {/* Other Languages Row */}
-            <div className="mt-5 flex flex-wrap items-center gap-2.5">
-              <span className="inline-flex items-center gap-1.5 text-[13px] font-medium text-[#5C5B58]">
-                <Globe className="h-4 w-4 text-[#46A302]" />
-                <span>Other languages</span>
-              </span>
-
-              <div className="flex flex-wrap items-center gap-2">
-                {languageLinks.map((lang) => (
-                  <Link
-                    key={lang.label}
-                    href={lang.href}
-                    className="rounded-lg border border-[#58CC02]/35 bg-[#F4FBEF]/65 px-3 py-1 text-[12.5px] font-semibold text-[#1E1E1C] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/12 hover:text-[#46A302]"
-                  >
-                    {lang.label}
-                  </Link>
-                ))}
-              </div>
-            </div>
 
             <div className="mt-5 flex items-center gap-2.5">
               {socialLinks.map((item) => {
@@ -108,7 +66,7 @@ export default function Footer() {
                     aria-label={item.label}
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-[#FAFAFA] text-[#5C5B58] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/10 hover:text-[#46A302]"
+                    className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200/90 bg-white text-[#5C5B58] transition-all hover:border-[#58CC02] hover:bg-[#58CC02]/10 hover:text-[#46A302]"
                   >
                     <Icon className="h-4 w-4" />
                   </Link>
@@ -116,12 +74,57 @@ export default function Footer() {
               })}
             </div>
           </div>
+
+          {/* Information & Legal Links */}
+          <div className="text-left md:col-span-4">
+            <p className="text-[11px] font-bold tracking-[0.14em] text-[#46A302] uppercase">
+              Information &amp; Legal
+            </p>
+
+            <nav
+              aria-label="Information and legal links"
+              className="mt-3.5 grid grid-cols-2 gap-x-4 gap-y-2.5"
+            >
+              {legalAndInfoLinks.map((item) => (
+                <Link
+                  key={item.label}
+                  href={item.href}
+                  className="text-[13.5px] font-medium text-[#5C5B58] transition-colors hover:text-[#46A302]"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
+
+          {/* Other Languages */}
+          <div className="text-left md:col-span-3">
+            <p className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.14em] text-[#46A302] uppercase">
+              <Globe className="h-3.5 w-3.5" />
+              <span>Other languages</span>
+            </p>
+
+            <div className="mt-3.5 flex flex-wrap gap-2">
+              {languageLinks.map((lang) => (
+                <Link
+                  key={lang.label}
+                  href={lang.href}
+                  className="rounded-lg border border-[#58CC02]/35 bg-white px-3 py-1.5 text-[12.5px] font-semibold text-[#1E1E1C] transition-all hover:border-[#58CC02] hover:bg-[#F4FBEF] hover:text-[#46A302]"
+                >
+                  {lang.label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Bottom Copyright Line */}
-        <div className="mt-10 flex flex-col gap-2 border-t border-slate-200/70 pt-6 text-left sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-2 border-t border-slate-200/80 pt-6 text-left sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[12px] text-[#7A7975]">
             © {year} Duolingo Plus Guide. All rights reserved.
+          </p>
+          <p className="text-[12px] text-[#7A7975]">
+            Independent informational guide for Android learners.
           </p>
         </div>
       </div>
