@@ -71,7 +71,7 @@ export default function KeyFeaturesSection() {
 >
   Key Features of <span className="text-[#58CC02]">Duolingo Plus</span> App
 </motion.h2>
-
+      <div className="mt-2 h-[3px] w-14 bg-[#58CC02]" />
           {/* 2-Column Compact Grid with Clean Padding & Bottom Borders */}
           <div className="mt-8 grid grid-cols-1 gap-x-10 gap-y-9 sm:grid-cols-2">
             {features.map(({ number, icon: Icon, title, description }, index) => (

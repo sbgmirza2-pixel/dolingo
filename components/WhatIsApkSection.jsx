@@ -19,7 +19,7 @@ export default function WhatIsApkSection() {
             >
               What Is <span className="text-[#58CC02]">Duolingo Plus</span> APK?
             </motion.h2>
-
+              <div className="mt-2 h-[3px] w-14 bg-[#58CC02]" />
             <motion.div
               initial={{ opacity: 0, y: 8 }}
               whileInView={{ opacity: 1, y: 0 }}

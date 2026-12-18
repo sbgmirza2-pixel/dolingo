@@ -6,14 +6,15 @@ const tocItems = [
   { id: "what-is-duolingo-plus-apk", label: "What Is Duolingo Plus APK?" },
   { id: "app-information", label: "App Information" },
   { id: "key-features", label: "Key Features" },
-  { id: "languages", label: "40+ Languages" },
-  { id: "free-vs-premium", label: "Free vs Premium" },
   { id: "download-and-install", label: "Download & Install" },
+  { id: "screen-shots", label: "Screenshots" },
   { id: "how-to-use", label: "How to Use the App" },
   { id: "whats-new", label: "What's New in 6.106.7" },
   { id: "faqs", label: "FAQs" },
   { id: "conclusion", label: "Conclusion" },
 ];
+
+const NAVBAR_OFFSET = 96; // Sticky navbar ki height + thoda sa breathing room
 
 export default function TableOfContents({ defaultActive = "what-is-duolingo-plus-apk" }) {
   const [activeId, setActiveId] = useState(defaultActive);
@@ -26,7 +27,7 @@ export default function TableOfContents({ defaultActive = "what-is-duolingo-plus
     if (!sections.length) return;
 
     const handleScroll = () => {
-      const scrollPosition = window.scrollY + 140;
+      const scrollPosition = window.scrollY + NAVBAR_OFFSET + 44;
 
       for (let i = sections.length - 1; i >= 0; i--) {
         if (sections[i].offsetTop <= scrollPosition) {
@@ -46,7 +47,9 @@ export default function TableOfContents({ defaultActive = "what-is-duolingo-plus
     const target = document.getElementById(id);
     if (target) {
       e.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      const y =
+        target.getBoundingClientRect().top + window.scrollY - NAVBAR_OFFSET;
+      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
       setActiveId(id);
     }
   };

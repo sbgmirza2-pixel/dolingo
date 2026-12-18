@@ -80,6 +80,7 @@ export default function HowToUseSection() {
             How to Use <span className="text-[#58CC02]">Duolingo Plus</span> App
             on Android
           </motion.h2>
+          <div className="mt-2 h-[3px] w-14 bg-[#58CC02]" />
 
           {/* 2-Column Editorial Usage Grid */}
           <div className="mt-8 grid grid-cols-1 gap-x-10 gap-y-9 sm:grid-cols-2">

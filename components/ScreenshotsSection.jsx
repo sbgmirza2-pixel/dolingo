@@ -27,7 +27,7 @@ export default function ScreenshotsSection() {
   };
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <section  id= "screen-shots"className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <style jsx>{`
         .green-scrollbar {
           scrollbar-width: thin;
@@ -49,11 +49,13 @@ export default function ScreenshotsSection() {
         }
       `}</style>
 
-      <div className="mb-6 flex items-center gap-3 text-left">
-        <span className="h-6 w-1 rounded-full bg-[#58CC02]" />
-        <h2 className="font-display text-2xl font-bold tracking-tight text-[#1E1E1C] sm:text-3xl">
-          Screen<span className="text-[#58CC02]">shots</span>
-        </h2>
+      <div className="mb-6 flex items-end justify-between border-b border-slate-200 pb-2.5 text-left">
+        <div>
+          <h2 className="font-display text-2xl font-bold tracking-tight text-[#1E1E1C] sm:text-3xl">
+            Screen<span className="text-[#58CC02]">shots</span>
+          </h2>
+          <div className="mt-2 h-[3px] w-14 bg-[#58CC02]" />
+        </div>
       </div>
 
       <div className="relative">

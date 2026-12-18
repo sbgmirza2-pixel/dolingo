@@ -132,14 +132,14 @@ async function ResolvedBlogArticle({ paramsPromise }) {
               )}
 
               {section.items?.length > 0 && (
-                <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
+                <div className="mt-5 columns-1 gap-4 md:columns-2">
                   {section.items.map((item) => (
                     <div
                       key={item.title}
-                      className="group relative flex overflow-hidden rounded-lg border border-[#58CC02]/35 bg-white/85 ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
+                      className="group relative mb-4 flex break-inside-avoid overflow-hidden rounded-none border border-[#58CC02]/35 bg-white/85 ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
                     >
                       <div className="w-1.5 shrink-0 bg-[#58CC02]/45 transition-colors group-hover:bg-[#58CC02]" />
-                      <div className="flex flex-1 flex-col justify-between p-5">
+                      <div className="flex-1 p-5">
                         <h3 className="font-display text-[16px] font-bold leading-snug text-[#1E1E1C] transition-colors group-hover:text-[#46A302]">
                           {item.title}
                         </h3>

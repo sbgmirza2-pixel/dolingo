@@ -25,15 +25,15 @@ const highlights = [
 
 export default function Hero() {
   return (
-    <section className="flex min-h-[calc(100vh-84px)] items-center bg-white">
-      <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+    <section className="overflow-x-clip bg-white">
+      <div className="mx-auto w-full max-w-6xl px-4 pt-6 pb-8 sm:px-6 sm:py-14">
         <div className="max-w-3xl text-left">
           {/* Fraunces Display Heading */}
           <motion.h1
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.04 }}
-            className="font-display text-4xl font-bold leading-[1.12] tracking-tight text-[#1E1E1C] sm:text-5xl lg:text-[54px]"
+            className="font-display text-[34px] font-bold leading-[1.1] tracking-tight text-[#1E1E1C] sm:text-5xl lg:text-[54px]"
           >
             Duolingo <span className="text-[#58CC02]">Plus</span>
           </motion.h1>
@@ -43,7 +43,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.08 }}
-            className="mt-5 max-w-2xl text-[15.5px] font-normal leading-[1.72] tracking-[-0.005em] text-[#5C5B58] sm:text-[16.5px]"
+            className="mt-4 max-w-2xl text-[14.5px] font-normal leading-[1.7] tracking-[-0.005em] text-[#5C5B58] sm:mt-5 sm:text-[16.5px] sm:leading-[1.72]"
           >
             Duolingo Plus is a language learning app that people can use on
             Android phones. It offers Spanish, French, English and many other
@@ -60,25 +60,35 @@ export default function Hero() {
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.12 }}
-            className="mt-6 flex flex-wrap items-center justify-start gap-3.5"
+            className="mt-5 flex flex-col gap-2.5 sm:mt-6 sm:flex-row sm:flex-wrap sm:items-center sm:justify-start sm:gap-3.5"
           >
-            <Link
-              href="/download"
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#58CC02] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_3px_0_#46A302] transition hover:bg-[#61E002] active:translate-y-0.5 active:shadow-none sm:text-[15px]"
-            >
-              <Download className="h-4 w-4" />
-              Download Now
-            </Link>
+            <div className="flex w-full items-center gap-2.5 sm:w-auto sm:gap-3.5">
+              <Link
+                href="/download"
+                className="inline-flex flex-1 touch-manipulation items-center justify-center gap-2 rounded-lg bg-[#58CC02] px-4 py-2.5 text-sm font-semibold text-white shadow-[0_3px_0_#46A302] transition hover:bg-[#61E002] active:translate-y-0.5 active:shadow-none sm:flex-initial sm:px-5 sm:text-[15px]"
+              >
+                <Download className="h-4 w-4 shrink-0" />
+                Download Now
+              </Link>
 
-            <Link
-              href="#features"
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-5 py-2.5 text-sm font-semibold text-[#1E1E1C] shadow-[0_3px_0_#E2E8F0] transition hover:bg-slate-50 active:translate-y-0.5 active:shadow-none sm:text-[15px]"
-            >
-              <Sparkles className="h-4 w-4 text-[#58CC02]" />
-              See Features
-            </Link>
+              <div className="shrink-0 sm:hidden">
+                <SharePopover align="left" />
+              </div>
+            </div>
 
-            <SharePopover align="left" />
+            <div className="flex items-center gap-3.5">
+              <Link
+                href="#features"
+                className="inline-flex flex-1 touch-manipulation items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#1E1E1C] shadow-[0_3px_0_#E2E8F0] transition hover:bg-slate-50 active:translate-y-0.5 active:shadow-none sm:flex-initial sm:px-5 sm:text-[15px]"
+              >
+                <Sparkles className="h-4 w-4 shrink-0 text-[#58CC02]" />
+                See Features
+              </Link>
+
+              <div className="hidden sm:inline-flex">
+                <SharePopover align="left" />
+              </div>
+            </div>
           </motion.div>
 
           {/* Compact & Subtle Feature Strip */}
@@ -86,11 +96,11 @@ export default function Hero() {
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.16 }}
-            className="mt-7 flex max-w-2xl flex-wrap items-center gap-x-6 gap-y-3 border-t border-slate-100 pt-5"
+            className="mt-6 grid max-w-2xl grid-cols-1 gap-3 border-t border-slate-100 pt-4 sm:mt-7 sm:flex sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-3 sm:pt-5"
           >
             {highlights.map(({ icon: Icon, title, subtitle }) => (
-              <div key={title} className="flex items-center gap-2">
-                <Icon className="h-3.5 w-3.5 shrink-0 stroke-[2.2] text-[#58CC02]" />
+              <div key={title} className="flex items-center gap-2.5 sm:gap-2">
+                <Icon className="h-4 w-4 shrink-0 stroke-[2.2] text-[#58CC02] sm:h-3.5 sm:w-3.5" />
                 <div className="leading-tight">
                   <p className="text-xs font-semibold text-[#1E1E1C]">
                     {title}

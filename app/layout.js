@@ -1,5 +1,6 @@
 import { Inter, Fraunces } from "next/font/google";
 import "./globals.css";
+import BackToTop from "@/components/BackToTop";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -18,6 +19,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${inter.variable} ${fraunces.variable}`}>
       <body className="font-sans antialiased bg-white text-[#1E1E1C]">
         {children}
+        <BackToTop />
       </body>
     </html>
   );
