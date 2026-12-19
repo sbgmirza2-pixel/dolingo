@@ -73,6 +73,7 @@ export const blogs = [
   alt: "Duolingo unlimited hearts Super screen",
 },
       },
+
       {
         heading: "Duolingo Hearts vs Energy: What's the Difference?",
         paragraphs: [
@@ -143,6 +144,10 @@ export const blogs = [
           "The Duolingo Practice Hub, also called the Practice tab, is a section of the app where you can choose extra exercises for specific skills. It helps you revisit previous lessons and spend more time on areas that need attention.",
           "The regular learning path moves you through course material. The Practice Hub lets you choose what to review. You can work on mistakes, study familiar words, or focus on speaking and listening without following the next lesson in order.",
         ],
+        image: {
+          src: "/blog2/Practice%20Hub.webp",
+          alt: "Duolingo practice hub screen",
+        },
       },
       {
         heading: "How to Find the Duolingo Practice Hub",
@@ -178,6 +183,20 @@ export const blogs = [
           {
             title: "4. Listen: Train Your Listening Skills",
             text: "The Listen section focuses on understanding spoken language. You hear words or sentences and answer questions based on the audio. This practice can help when you understand written exercises but find it harder to follow spoken words. Listen to the full audio before choosing an answer. Pay attention to word sounds and sentence meaning rather than selecting an option too quickly.",
+          },
+        ],
+        images: [
+          {
+            src: "/blog2/Mistakes%20Review.webp",
+            alt: "Duolingo mistakes review practice screen",
+          },
+          {
+            src: "/blog2/Vocabulary%20Practice.webp",
+            alt: "Duolingo vocabulary practice screen",
+          },
+          {
+            src: "/blog2/Speaking%20Practice.webp",
+            alt: "Duolingo speaking practice screen",
           },
         ],
       },
@@ -266,6 +285,10 @@ export const blogs = [
           "When Duolingo announced the change, it confirmed that existing Plus subscribers would automatically become Super subscribers. They did not need to buy another subscription, create a new account, or move their learning progress. The company also confirmed that the subscription price would stay the same during the original rebranding.",
           "The main difference is the name and visual identity. Super Duolingo continued the premium service that users already knew as Duolingo Plus. The newer features were added over time rather than introduced as part of a completely separate subscription.",
         ],
+        image: {
+          src: "/blog3/Old%20Duolingo%20Plus%20Logo.webp",
+          alt: "Old Duolingo Plus logo branding",
+        },
         table: {
           headers: ["Feature", "Duolingo Plus", "Super Duolingo"],
           rows: [
@@ -299,6 +322,10 @@ export const blogs = [
         paragraphs: [
           "Super Duolingo offers several features that give subscribers more ways to study and review lessons. Its current benefits go beyond the original Plus experience. Duolingo may also update these features as the app changes.",
         ],
+        image: {
+          src: "/blog3/Super%20Subscription%20Features.webp",
+          alt: "Super Duolingo subscription features overview",
+        },
         items: [
           {
             title: "1. Ad-Free Learning",
@@ -390,6 +417,10 @@ export const blogs = [
           "Super Duolingo focuses on removing some limits and providing extra benefits. Free users see advertisements and have limited Hearts, while Super subscribers can study without regular ads and use unlimited Hearts.",
           "The main learning content is available in both versions. Super changes the experience through its additional subscription benefits rather than providing a separate collection of premium courses.",
         ],
+        image: {
+          src: "/blog4/Free%20vs%20Super%20Comparison.webp",
+          alt: "Duolingo Free vs Super comparison chart",
+        },
         table: {
           headers: ["Feature", "Duolingo Free", "Super Duolingo"],
           rows: [
@@ -423,6 +454,10 @@ export const blogs = [
         paragraphs: [
           "Duolingo Free provides access to its main learning features without requiring a monthly or yearly payment. You can create an account, select a language, follow lessons, and build a daily learning habit.",
         ],
+        image: {
+          src: "/blog4/Free%20Version%20Advertisement.webp",
+          alt: "Duolingo free version advertisement screen",
+        },
         items: [
           {
             title: "1. Free Language Lessons",
@@ -451,6 +486,10 @@ export const blogs = [
         paragraphs: [
           "Super Duolingo is the official paid subscription that adds benefits to the regular Duolingo experience. It is designed for learners who want fewer interruptions and more flexibility when completing lessons.",
         ],
+        image: {
+          src: "/blog4/Unlimited%20Hearts.webp",
+          alt: "Super Duolingo unlimited hearts feature screen",
+        },
         items: [
           {
             title: "1. Ad-Free Learning",
