@@ -567,7 +567,7 @@ export const blogs = [
       },
     ],
   },
-  {
+{
     slug: "duolingo-mod-apk-features-and-limitations-what-actually-works",
     title: "Duolingo MOD APK Features and Limitations: What Actually Works?",
     category: "Phase 1: SEO + SERP Gaps",
@@ -587,6 +587,10 @@ export const blogs = [
         paragraphs: [
           "Different MOD APK versions advertise different features. These are common claims found in MOD APK descriptions, not verified features of every modified version.",
         ],
+        image: {
+          src: "/blog5/Features%20Comparison%20Reference.webp",
+          alt: "Duolingo MOD APK features comparison reference",
+        },
         table: {
           headers: ["Advertised feature", "What it claims", "What to expect"],
           rows: [
@@ -635,6 +639,10 @@ export const blogs = [
           "Server-controlled features work differently. Subscription status, account information, saved progress, and online rewards may require confirmation from Duolingo's services. Changing the installed APK does not give its developer control over those systems.",
           "For this reason, a feature that appears unlocked on the screen may not work when the app checks your account online. No specific Duolingo MOD APK version has been independently tested for this article. These points explain how local modifications and server-controlled features differ; they should not be treated as confirmation that a particular MOD works.",
         ],
+        image: {
+          src: "/blog5/Original%20App%20Hearts.webp",
+          alt: "Original Duolingo app hearts indicator",
+        },
         table: {
           headers: ["Feature type", "Where it is controlled", "What a MOD can guarantee"],
           rows: [
@@ -699,6 +707,10 @@ export const blogs = [
           "An APK downloaded from an unknown website may not contain the same code as the official Duolingo release. It may also be repackaged with unwanted software or harmful components. A download page claiming that a file is virus-free does not prove that it is safe.",
           "For better account and device security, use the official Duolingo app from Google Play or the official website. Keep Play Protect enabled and avoid entering your account password into applications you do not trust.",
         ],
+        image: {
+          src: "/blog5/Google%20Play%20Protect.webp",
+          alt: "Google Play Protect security scan screen",
+        },
       },
       {
         heading: "Conclusion",
@@ -734,7 +746,7 @@ export const blogs = [
       },
     ],
   },
-  {
+ {
     slug: "duolingo-streak-how-daily-progress-works",
     title: "Duolingo Streak: How Daily Progress Works",
     category: "Phase 2: Supporting Features & Learning Guides",
@@ -747,6 +759,10 @@ export const blogs = [
           "A Duolingo Streak represents the number of consecutive days you have completed a learning activity. You need to finish at least one qualifying lesson before your daily deadline to increase the count.",
           "For example, if you practise for five days in a row, your Streak reaches five. Completing another lesson on the next day increases it to six. The flame icon changes as your Streak grows, and you can check your progress from the Streak section.",
         ],
+        image: {
+          src: "/blog6/Streak%20Flame%20Counter.webp",
+          alt: "Duolingo streak flame counter screen",
+        },
       },
       {
         heading: "How Does Daily Streak Progress Work?",
@@ -761,6 +777,10 @@ export const blogs = [
           "Streak Freeze protects your existing Streak when you miss a day of practice. You need to purchase and equip it before the missed day. If you have an available Streak Freeze, Duolingo can use it to protect your progress automatically.",
           "You can usually purchase Streak Freezes from the Shop using Gems. The number you can equip may depend on your account and current app version. Remember that a Freeze is protection for a future missed day, not a way to recover an already lost Streak.",
         ],
+        image: {
+          src: "/blog6/Streak%20Freeze%20Shop.webp",
+          alt: "Duolingo streak freeze in the shop",
+        },
       },
       {
         heading: "What Happens If You Miss a Day?",
@@ -788,6 +808,10 @@ export const blogs = [
           "The Streak calendar shows your daily learning activity and helps you see which days you completed lessons.",
           "Open your Streak section by tapping the flame icon on your Duolingo home screen. Depending on your app version, you can view your recent activity, milestones, and other Streak details there.",
         ],
+        image: {
+          src: "/blog6/Streak%20Calendar%20History.webp",
+          alt: "Duolingo streak calendar history view",
+        },
       },
       {
         heading: "Tips for Maintaining a Long Streak",
