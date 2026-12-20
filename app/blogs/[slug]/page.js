@@ -78,19 +78,20 @@ async function ResolvedBlogArticle({ paramsPromise }) {
                 <div
                   className={`mt-5 ${
                     imgs.length > 1
-                      ? "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
-                      : "mx-auto max-w-sm"
+                      ? "grid grid-cols-1 items-start gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                      : "flex justify-center"
                   }`}
                 >
                   {imgs.map((img, i) => (
                     <figure
                       key={i}
-                      className="flex h-full flex-col justify-center rounded-none border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15"
+                      className="w-fit max-w-full rounded-none border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15"
                     >
                       <img
                         src={img.src}
                         alt={img.alt}
-                        className="h-64 w-full object-contain"
+                        loading="lazy"
+                        className="block h-auto w-auto max-h-[520px] max-w-full"
                       />
                     </figure>
                   ))}
