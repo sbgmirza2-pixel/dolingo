@@ -7,7 +7,7 @@ const appDetails = [
   { label: "File Format", value: "APK" },
   { label: "Developer", value: "Duolingo" },
   { label: "Package Name", value: "com.duolingo" },
-  { label: "MOD Features", value: "Premium Unlocked", highlight: true },
+  { label: "MOD Features", value: "Premium Unlocked" },
 ];
 
 export default function AppInformation() {
@@ -24,27 +24,18 @@ export default function AppInformation() {
         >
           Duolingo <span className="text-[#58CC02]">App Information</span>
         </h2>
-      
       </div>
 
       <dl className="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
         {appDetails.map((item) => (
           <div
             key={item.label}
-            className={`rounded-2xl border px-5 py-4 transition-colors ${
-              item.highlight
-                ? "border-[#58CC02]/50 bg-[#F4FBEF]"
-                : "border-slate-200/90 bg-[#F8FAFC] hover:border-[#58CC02]/40"
-            }`}
+            className="rounded-2xl border border-slate-200/90 bg-[#F8FAFC] px-5 py-4 transition-colors hover:border-[#58CC02]/40"
           >
             <dt className="text-[11px] font-bold tracking-[0.08em] text-[#7A7975] uppercase">
               {item.label}
             </dt>
-            <dd
-              className={`mt-1.5 text-[15.5px] font-bold leading-snug ${
-                item.highlight ? "text-[#46A302]" : "text-[#1E1E1C]"
-              }`}
-            >
+            <dd className="mt-1.5 text-[15.5px] font-bold leading-snug text-[#1E1E1C]">
               {item.value}
             </dd>
           </div>
