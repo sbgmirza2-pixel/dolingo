@@ -78,21 +78,19 @@ async function ResolvedBlogArticle({ paramsPromise }) {
                 <div
                   className={`mt-5 ${
                     imgs.length > 1
-                      ? "columns-1 gap-4 sm:columns-2 lg:columns-3"
-                      : ""
+                      ? "grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                      : "mx-auto max-w-sm"
                   }`}
                 >
                   {imgs.map((img, i) => (
                     <figure
                       key={i}
-                      className={`break-inside-avoid rounded-none border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15 ${
-                        imgs.length > 1 ? "mb-4" : "mx-auto max-w-sm"
-                      }`}
+                      className="flex h-full flex-col justify-center rounded-none border border-[#58CC02]/35 bg-white p-3 ring-1 ring-[#58CC02]/15"
                     >
                       <img
                         src={img.src}
                         alt={img.alt}
-                        className="mx-auto h-auto max-h-[540px] w-full object-contain"
+                        className="h-64 w-full object-contain"
                       />
                     </figure>
                   ))}
@@ -127,11 +125,11 @@ async function ResolvedBlogArticle({ paramsPromise }) {
               )}
 
               {section.items?.length > 0 && (
-                <div className="mt-5 columns-1 gap-4 md:columns-2">
+                <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
                   {section.items.map((item) => (
                     <div
                       key={item.title}
-                      className="group relative mb-4 flex break-inside-avoid overflow-hidden rounded-none border border-[#58CC02]/35 bg-white/85 ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
+                      className="group relative flex h-full overflow-hidden rounded-none border border-[#58CC02]/35 bg-white/85 ring-1 ring-[#58CC02]/15 backdrop-blur-md transition duration-200 hover:border-[#58CC02]/75 hover:bg-[#F4FBEF]/55 hover:ring-[#58CC02]/30"
                     >
                       <div className="w-1.5 shrink-0 bg-[#58CC02]/45 transition-colors group-hover:bg-[#58CC02]" />
                       <div className="flex-1 p-5">

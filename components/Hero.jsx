@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Download, Sparkles, Globe, Ban, WifiOff } from "lucide-react";
+import { Download, BookOpen, Globe, Ban, WifiOff } from "lucide-react";
 import SharePopover from "./SharePopover";
 
 const highlights = [
@@ -78,11 +78,11 @@ export default function Hero() {
 
             <div className="flex items-center gap-3.5">
               <Link
-                href="#features"
+                href="#download-and-install"
                 className="inline-flex flex-1 touch-manipulation items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#1E1E1C] shadow-[0_3px_0_#E2E8F0] transition hover:bg-slate-50 active:translate-y-0.5 active:shadow-none sm:flex-initial sm:px-5 sm:text-[15px]"
               >
-                <Sparkles className="h-4 w-4 shrink-0 text-[#58CC02]" />
-                See Features
+                <BookOpen className="h-4 w-4 shrink-0 text-[#58CC02]" />
+                Installation Guide
               </Link>
 
               <div className="hidden sm:inline-flex">

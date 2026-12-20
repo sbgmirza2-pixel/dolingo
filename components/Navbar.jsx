@@ -40,9 +40,7 @@ export default function Navbar() {
           <Link
             href="/blogs"
             className={`transition hover:text-slate-900 ${
-              isBlogsActive
-                ? "border-b-2 border-[#58CC02] pb-0.5 text-[#46A302]"
-                : ""
+              isBlogsActive ? "text-[#46A302]" : ""
             }`}
           >
             Blogs

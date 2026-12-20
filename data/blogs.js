@@ -286,7 +286,7 @@ export const blogs = [
           "The main difference is the name and visual identity. Super Duolingo continued the premium service that users already knew as Duolingo Plus. The newer features were added over time rather than introduced as part of a completely separate subscription.",
         ],
         image: {
-          src: "/blog3/Old%20Duolingo%20Plus%20Logo.webp",
+          src: "/blog3/Old Duolingo Plus Logo.webp",
           alt: "Old Duolingo Plus logo branding",
         },
         table: {
@@ -868,12 +868,20 @@ export const blogs = [
           "XP stands for Experience Points. Duolingo awards these points when you complete eligible learning activities. Your XP total shows how much activity you have completed, but it does not directly measure your language fluency.",
           "You can earn XP through regular lessons, timed challenges, Stories where available, practice activities, and other exercises. The amount depends on the activity and any active XP bonuses.",
         ],
+        image: {
+          src: "/blog7/XP%20Level%20Progress.webp",
+          alt: "Duolingo XP level progress screen",
+        },
       },
       {
         heading: "How to Earn XP Points",
         paragraphs: [
           "There are several ways to earn XP while using Duolingo.",
         ],
+        image: {
+          src: "/blog7/Lesson%20XP%20Earned.webp",
+          alt: "Duolingo lesson XP earned summary screen",
+        },
         items: [
           {
             title: "1. Complete Regular Lessons",
@@ -899,6 +907,10 @@ export const blogs = [
           "Leaderboards allow learners to compete against other users in weekly leagues. Your position depends on the XP you earn during the competition period.",
           "The weekly competition normally begins on Sunday according to your device's local time. You can see your ranking and compare your progress with other participants through the Leaderboard section.",
         ],
+        image: {
+          src: "/blog7/Lesson%20Path%20Progress.webp",
+          alt: "Duolingo lesson path progress screen",
+        },
       },
       {
         heading: "Duolingo Leagues Explained",
@@ -980,7 +992,7 @@ export const blogs = [
       },
     ],
   },
-  {
+ {
     slug: "duolingo-legendary-levels-how-they-work",
     title: "Duolingo Legendary Levels: How They Work",
     category: "Phase 2: Supporting Features & Learning Guides",
@@ -1000,6 +1012,10 @@ export const blogs = [
           "Legendary challenges are connected to completed parts of your learning path. You first need to finish the regular lessons required to unlock them.",
           "After opening an eligible unit, look for its Legendary option. The app will display the challenge and explain the requirements before you begin. You then answer the questions and try to complete the challenge within the displayed rules. The number of exercises and the available attempts can vary with the course and app version.",
         ],
+        image: {
+          src: "/blog8/Weekly%20Leaderboard.webp",
+          alt: "Duolingo weekly leaderboard screen",
+        },
       },
       {
         heading: "How to Unlock Legendary Levels",
@@ -1046,6 +1062,10 @@ export const blogs = [
           "After completing the required challenges, the unit receives Legendary status. You can then continue through your learning path or revisit other completed units.",
           "Legendary completion is a way to review older material, but it does not mean you have permanently mastered every word or grammar rule. Revisiting the material later can still be useful.",
         ],
+        image: {
+          src: "/blog8/Daily%20Quests%20Rewards.webp",
+          alt: "Duolingo daily quests and rewards screen",
+        },
       },
       {
         heading: "Tips for Completing Legendary Challenges",
@@ -1105,6 +1125,10 @@ export const blogs = [
         paragraphs: [
           "Duolingo offers courses in many languages, including widely spoken languages and some less common options. This list represents examples of languages available on Duolingo. The courses shown to you may depend on your starting language and the current course catalogue.",
         ],
+        image: {
+          src: "/blog9/Language%20Courses%20List.webp",
+          alt: "Duolingo available language courses list",
+        },
         bullets: [
           "English",
           "Spanish",
@@ -1178,6 +1202,10 @@ export const blogs = [
         paragraphs: [
           "Yes. Duolingo has expanded beyond traditional language learning. Its platform also offers other educational subjects.",
         ],
+        image: {
+          src: "/blog9/Math%2C%20Music%20and%20Chess%20Courses.webp",
+          alt: "Duolingo Math, Music, and Chess courses",
+        },
         items: [
           {
             title: "Duolingo Math",
@@ -1220,6 +1248,10 @@ export const blogs = [
         paragraphs: [
           "You can check the available courses through the Duolingo app or website. Some courses may not appear for every starting language.",
         ],
+        image: {
+          src: "/blog9/Choose%20Language%20Course.webp",
+          alt: "Duolingo choose language course screen",
+        },
         bullets: [
           "1. Open Duolingo.",
           "2. Go to your course selection area.",
@@ -1282,6 +1314,10 @@ export const blogs = [
         paragraphs: [
           "Speaking exercises can appear in regular lessons and dedicated practice activities. You may need to allow microphone access before using these exercises.",
         ],
+        image: {
+          src: "/blog10/Speaking%20Microphone%20Exercise.webp",
+          alt: "Duolingo speaking microphone exercise screen",
+        },
         bullets: [
           "1. Open a lesson or speaking practice activity.",
           "2. Read the displayed instruction.",
@@ -1297,6 +1333,10 @@ export const blogs = [
           "Listening practice helps you understand spoken words and sentences. You hear audio in your target language and answer questions based on what you understand.",
           "These exercises can include selecting a matching sentence, filling in missing words, or identifying the correct translation. Repeated listening activities help you become familiar with pronunciation and common speech patterns.",
         ],
+        image: {
+          src: "/blog10/Listening%20Exercise.webp",
+          alt: "Duolingo listening exercise screen",
+        },
       },
       {
         heading: "Duolingo Listening Exercises",
@@ -1350,6 +1390,10 @@ export const blogs = [
           "Roleplay offers conversational activities based on different situations. Learners respond to characters and practise using the target language in context.",
           "Feature availability has changed with Duolingo's subscription updates. Video Call is being included in Super for eligible subscribers, while Roleplay availability remains tied to supported Max access and courses. In Pakistan, Duolingo's current help information lists Video Call availability but not Roleplay. Access can also depend on the supported language and device.",
         ],
+        image: {
+          src: "/blog10/Video%20Call%20with%20Lily.webp",
+          alt: "Duolingo AI Video Call with Lily screen",
+        },
       },
       {
         heading: "Microphone Permissions for Speaking Practice",
@@ -1445,6 +1489,10 @@ export const blogs = [
         paragraphs: [
           "Check the file name and size before continuing. Avoid opening files that have unexpected extensions or come from suspicious download buttons.",
         ],
+        image: {
+          src: "/blog11/Downloaded%20APK%20in%20Android%20Files.webp",
+          alt: "Downloaded Duolingo APK file in Android Files",
+        },
         bullets: [
           "1. Open your trusted APK download website.",
           "2. Find the Duolingo download page.",
@@ -1459,6 +1507,10 @@ export const blogs = [
         paragraphs: [
           "Android may block an APK installation until you allow the application that downloaded the file to install apps. The menu names can differ between Android devices. Only allow installation from a source you trust, and turn the permission off again when you finish if you do not need it.",
         ],
+        image: {
+          src: "/blog11/Allow%20Installation%20from%20Unknown%20Sources.webp",
+          alt: "Allow installation from unknown sources setting on Android",
+        },
         bullets: [
           "1. Open your phone's Settings.",
           "2. Go to Apps or Security, depending on your Android version.",
@@ -1472,6 +1524,10 @@ export const blogs = [
         paragraphs: [
           "Once the file is downloaded and the required permission is enabled, follow these steps. If Android displays a security warning, review it carefully rather than ignoring it automatically.",
         ],
+        image: {
+          src: "/blog11/Android%20Install%20Confirmation.webp",
+          alt: "Android APK install confirmation prompt",
+        },
         bullets: [
           "1. Open File Manager on your phone.",
           "2. Go to the Downloads folder.",
@@ -1533,7 +1589,7 @@ export const blogs = [
       },
     ],
   },
-  {
+ {
     slug: "duolingo-apk-not-installing-common-problems-and-fixes",
     title: "Duolingo APK Not Installing: Common Problems and Fixes",
     category: "Phase 3: Download, Troubleshooting & Trust",
@@ -1559,6 +1615,20 @@ export const blogs = [
         heading: "Step-by-Step Fixes for APK Installation Errors",
         paragraphs: [
           "Before downloading another file, check the reason for the installation failure. Different errors need different solutions, and removing the wrong app or changing system settings can create more problems.",
+        ],
+        images: [
+          {
+            src: "/blog12/APK%20Signature%20Conflict%20Error.webp",
+            alt: "Android APK signature conflict error prompt",
+          },
+          {
+            src: "/blog12/Insufficient%20Storage%20Error.webp",
+            alt: "Android insufficient storage installation error",
+          },
+          {
+            src: "/blog12/App%20Not%20Installed%20Error.webp",
+            alt: "Android app not installed error message",
+          },
         ],
         items: [
           {
@@ -1651,6 +1721,10 @@ export const blogs = [
           "Duolingo login problems can prevent you from opening your account, continuing lessons, or accessing saved learning progress. Sometimes the app rejects your password, gets stuck on the login screen, or fails when you try to sign in with Google. These problems may be related to incorrect account details, internet issues, or temporary app errors.",
           "Before creating a new account, check whether you are using the same email address or sign-in method connected to your original profile. This is important because creating another account may make it look like your previous learning progress has disappeared.",
         ],
+        image: {
+          src: "/blog13/Duolingo%20Login%20Screen.webp",
+          alt: "Duolingo login screen",
+        },
         bullets: [
           "Incorrect email address or password.",
           "Using the wrong Google account.",
@@ -1667,6 +1741,10 @@ export const blogs = [
         paragraphs: [
           "Identifying the problem can help you choose the right solution.",
         ],
+        image: {
+          src: "/blog13/Duolingo%20Google%20Sign%20In.webp",
+          alt: "Duolingo Google sign-in option",
+        },
         items: [
           {
             title: "Fix 1: Check Your Email and Password",
@@ -1703,6 +1781,10 @@ export const blogs = [
         paragraphs: [
           "If the usual steps do not work, use the official Duolingo Help Center. Provide the email address connected to your account and explain the error you are receiving. Do not share your password with anyone claiming to offer account recovery.",
         ],
+        image: {
+          src: "/blog13/Forgot%20Password%20Screen.webp",
+          alt: "Duolingo forgot password recovery screen",
+        },
       },
       {
         heading: "Conclusion",
@@ -1734,7 +1816,7 @@ export const blogs = [
       },
     ],
   },
-  {
+ {
     slug: "how-to-update-duolingo-apk-on-android",
     title: "How to Update Duolingo APK on Android",
     category: "Phase 3: Download, Troubleshooting & Trust",
@@ -1787,6 +1869,10 @@ export const blogs = [
         paragraphs: [
           "If you use manual APK installation, follow these steps. Android may install the new version over the existing application if the package and signing certificate are compatible.",
         ],
+        image: {
+          src: "/blog14/APK%20Update%20Installation.webp",
+          alt: "Duolingo APK manual update installation screen",
+        },
         bullets: [
           "1. Open a trusted APK download source.",
           "2. Find the latest compatible Duolingo release.",
@@ -1812,6 +1898,10 @@ export const blogs = [
         paragraphs: [
           "An update can fail for several reasons.",
         ],
+        image: {
+          src: "/blog14/App%20Update%20Failed%20Error.webp",
+          alt: "Android app update failed error screen",
+        },
         items: [
           {
             title: "1. Signature Conflict",
@@ -1840,6 +1930,10 @@ export const blogs = [
         paragraphs: [
           "Avoid uninstalling your current application immediately, especially if you have not confirmed that your account progress is saved.",
         ],
+        image: {
+          src: "/blog14/App%20Not%20Installed%20Error.webp",
+          alt: "Android app not installed error message",
+        },
         bullets: [
           "Restart your Android phone.",
           "Check available storage.",
@@ -1880,7 +1974,7 @@ export const blogs = [
       },
     ],
   },
-  {
+ {
     slug: "duolingo-apk-safety-permissions-and-privacy-what-to-know",
     title: "Duolingo APK Safety, Permissions and Privacy: What to Know",
     category: "Phase 3: Download, Troubleshooting & Trust",
@@ -1900,6 +1994,10 @@ export const blogs = [
         paragraphs: [
           "Installing APK files from unfamiliar sources can expose your phone to several risks.",
         ],
+        image: {
+          src: "/blog15/Android%20APK%20Security%20Warning.webp",
+          alt: "Android APK security warning prompt",
+        },
         items: [
           {
             title: "1. Malware and Harmful Code",
@@ -1928,6 +2026,10 @@ export const blogs = [
         paragraphs: [
           "Duolingo uses certain Android permissions to support its learning activities and app features. The exact permission list can change depending on the version and features you use. Not every user needs every permission. For example, microphone access is relevant when you use speaking activities, while notifications are optional for practice reminders.",
         ],
+        image: {
+          src: "/blog15/Microphone%20Permission%20Settings.webp",
+          alt: "Android microphone permission settings screen",
+        },
         table: {
           headers: ["Permission", "Possible purpose"],
           rows: [
@@ -1944,6 +2046,10 @@ export const blogs = [
         paragraphs: [
           "You can review the permissions granted to Duolingo through your phone settings. Android menu names may differ between phone brands and system versions. Only allow permissions that are needed for features you actually use.",
         ],
+        image: {
+          src: "/blog15/Duolingo%20App%20Permissions.webp",
+          alt: "Duolingo app permissions overview on Android",
+        },
         bullets: [
           "1. Open Settings.",
           "2. Select Apps.",
@@ -1974,6 +2080,10 @@ export const blogs = [
         paragraphs: [
           "Google Play Protect is Android's built-in application security service. It checks applications for potentially harmful behaviour and can warn you about unsafe software. It can also scan applications installed from outside Google Play. Keep Play Protect enabled and take its warnings seriously. Avoid turning off security protection simply to install an unfamiliar APK.",
         ],
+        image: {
+          src: "/blog15/Google%20Play%20Protect%20Scan.webp",
+          alt: "Google Play Protect scan screen on Android",
+        },
         bullets: [
           "1. Open Google Play Store.",
           "2. Tap your profile picture.",
