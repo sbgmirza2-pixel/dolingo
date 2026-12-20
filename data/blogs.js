@@ -185,20 +185,6 @@ export const blogs = [
             text: "The Listen section focuses on understanding spoken language. You hear words or sentences and answer questions based on the audio. This practice can help when you understand written exercises but find it harder to follow spoken words. Listen to the full audio before choosing an answer. Pay attention to word sounds and sentence meaning rather than selecting an option too quickly.",
           },
         ],
-        images: [
-          {
-            src: "/blog2/Mistakes%20Review.webp",
-            alt: "Duolingo mistakes review practice screen",
-          },
-          {
-            src: "/blog2/Vocabulary%20Practice.webp",
-            alt: "Duolingo vocabulary practice screen",
-          },
-          {
-            src: "/blog2/Speaking%20Practice.webp",
-            alt: "Duolingo speaking practice screen",
-          },
-        ],
       },
       {
         heading: "Other Content in the Practice Hub",
@@ -1616,20 +1602,7 @@ export const blogs = [
         paragraphs: [
           "Before downloading another file, check the reason for the installation failure. Different errors need different solutions, and removing the wrong app or changing system settings can create more problems.",
         ],
-        images: [
-          {
-            src: "/blog12/APK%20Signature%20Conflict%20Error.webp",
-            alt: "Android APK signature conflict error prompt",
-          },
-          {
-            src: "/blog12/Insufficient%20Storage%20Error.webp",
-            alt: "Android insufficient storage installation error",
-          },
-          {
-            src: "/blog12/App%20Not%20Installed%20Error.webp",
-            alt: "Android app not installed error message",
-          },
-        ],
+        
         items: [
           {
             title: "Fix 1: Check the Downloaded APK File",
@@ -1930,10 +1903,7 @@ export const blogs = [
         paragraphs: [
           "Avoid uninstalling your current application immediately, especially if you have not confirmed that your account progress is saved.",
         ],
-        image: {
-          src: "/blog14/App%20Not%20Installed%20Error.webp",
-          alt: "Android app not installed error message",
-        },
+       
         bullets: [
           "Restart your Android phone.",
           "Check available storage.",
