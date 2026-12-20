@@ -1,11 +1,10 @@
 "use client";
 
-import { useState, useEffect } from "react";
-
 const tocItems = [
   { id: "what-is-duolingo-plus-apk", label: "What Is Duolingo Plus APK?" },
   { id: "app-information", label: "App Information" },
   { id: "key-features", label: "Key Features" },
+  { id: "pros-and-cons", label: "Pros and Cons" },
   { id: "download-and-install", label: "Download & Install" },
   { id: "screen-shots", label: "Screenshots" },
   { id: "how-to-use", label: "How to Use the App" },
@@ -14,35 +13,11 @@ const tocItems = [
   { id: "conclusion", label: "Conclusion" },
 ];
 
-const NAVBAR_OFFSET = 96; // Sticky navbar ki height + thoda sa breathing room
+const NAVBAR_OFFSET = 96;
 
-export default function TableOfContents({ defaultActive = "what-is-duolingo-plus-apk" }) {
-  const [activeId, setActiveId] = useState(defaultActive);
-
-  useEffect(() => {
-    const sections = tocItems
-      .map((item) => document.getElementById(item.id))
-      .filter(Boolean);
-
-    if (!sections.length) return;
-
-    const handleScroll = () => {
-      const scrollPosition = window.scrollY + NAVBAR_OFFSET + 44;
-
-      for (let i = sections.length - 1; i >= 0; i--) {
-        if (sections[i].offsetTop <= scrollPosition) {
-          setActiveId(sections[i].id);
-          return;
-        }
-      }
-      setActiveId(defaultActive);
-    };
-
-    handleScroll();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, [defaultActive]);
-
+export default function TableOfContents({
+  defaultActive = "what-is-duolingo-plus-apk",
+}) {
   const handleNavClick = (e, id) => {
     const target = document.getElementById(id);
     if (target) {
@@ -50,7 +25,6 @@ export default function TableOfContents({ defaultActive = "what-is-duolingo-plus
       const y =
         target.getBoundingClientRect().top + window.scrollY - NAVBAR_OFFSET;
       window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
-      setActiveId(id);
     }
   };
 
@@ -63,11 +37,10 @@ export default function TableOfContents({ defaultActive = "what-is-duolingo-plus
       <nav className="mt-4 border-l border-slate-200">
         <ul className="space-y-2.5">
           {tocItems.map((item) => {
-            const isActive = activeId === item.id;
+            const isActive = item.id === defaultActive;
 
             return (
               <li key={item.id} className="relative">
-                {/* Active Green Left Indicator */}
                 {isActive && (
                   <span
                     aria-hidden="true"

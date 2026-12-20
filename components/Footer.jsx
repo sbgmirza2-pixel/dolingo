@@ -8,8 +8,6 @@ const quickLinks = [
   { label: "Contact Us", href: "/contact-us" },
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
-  
-  
 ];
 
 const languageLinks = [
@@ -41,9 +39,9 @@ export default function Footer() {
             </Link>
 
             <p className="mt-3 max-w-md text-[14px] leading-[1.72] text-[#5C5B58]">
-              Learn languages with short daily lessons, offline practice,
-              ad-free study tips, installation steps, and release notes for
-              Android learners.
+              Learn languages with daily lessons, fun activities, XP, Streaks, and
+              Hearts. Discover Duolingo features, Android installation guides, and
+              the latest app updates.
             </p>
 
             <p className="mt-4 font-mono text-[11.5px] tracking-wide text-[#7A7975]">
@@ -96,10 +94,14 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Centered Copyright Line */}
-        <div className="mt-10 border-t border-slate-200/90 pt-6 text-center">
+        {/* Bottom Centered Copyright & Disclaimer */}
+        <div className="mt-10 space-y-1.5 border-t border-slate-200/90 pt-6 text-center">
           <p className="text-[12px] text-[#7A7975]">
             © {year} Duolingo Plus Guide. All rights reserved.
+          </p>
+          <p className="mx-auto max-w-2xl text-[11.5px] leading-relaxed text-[#7A7975]">
+            DuolingoPlus.net is an independent fan-made website and is not
+            affiliated with or endorsed by Duolingo, Inc.
           </p>
         </div>
       </div>

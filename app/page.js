@@ -10,6 +10,7 @@ import WhatsNewSection from "../components/WhatsNewSection";
 import ConclusionSection from "../components/ConclusionSection";
 import FaqSection from "../components/FaqSection";
 import Footer from "../components/Footer";
+import ProsAndCons from "@/components/ProsAndCons";
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
         <HowToUseSection />
         
         <WhatsNewSection />
+        <ProsAndCons />
          <FaqSection limit={4} showAllLink />
         <ConclusionSection />
         <Footer />

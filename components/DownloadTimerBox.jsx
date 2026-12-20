@@ -1,14 +1,55 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useCallback } from "react";
 import { Download } from "lucide-react";
+
+const TIMER_DURATION = 10;
 
 export default function DownloadTimerBox({
   apkUrl = "/files/duolingo-plus.apk",
   fileName = "Duolingo-Plus-v6.84.4.apk",
   fileSize = "68 MB",
 }) {
-  const [secondsLeft, setSecondsLeft] = useState(10);
+  const [secondsLeft, setSecondsLeft] = useState(TIMER_DURATION);
+  const [sessionKey, setSessionKey] = useState(0);
+
+  const resetTimer = useCallback(() => {
+    setSecondsLeft(TIMER_DURATION);
+    setSessionKey((k) => k + 1);
+  }, []);
+
+  // Reset on mount / route re-entry + bfcache restore + page leave / tab switch
+  useEffect(() => {
+    resetTimer();
+
+    const handlePageHide = () => {
+      setSecondsLeft(TIMER_DURATION);
+    };
+
+    const handlePageShow = (event) => {
+      if (event.persisted) {
+        resetTimer();
+      }
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        setSecondsLeft(TIMER_DURATION);
+      } else {
+        resetTimer();
+      }
+    };
+
+    window.addEventListener("pagehide", handlePageHide);
+    window.addEventListener("pageshow", handlePageShow);
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
+    return () => {
+      window.removeEventListener("pagehide", handlePageHide);
+      window.removeEventListener("pageshow", handlePageShow);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
+  }, [resetTimer]);
 
   useEffect(() => {
     if (secondsLeft <= 0) return;
@@ -20,11 +61,11 @@ export default function DownloadTimerBox({
     return () => clearInterval(timer);
   }, [secondsLeft]);
 
-  const progress = ((10 - secondsLeft) / 10) * 100;
+  const progress = ((TIMER_DURATION - secondsLeft) / TIMER_DURATION) * 100;
   const isReady = secondsLeft === 0;
 
   return (
-    <div className="my-7 max-w-xl text-left">
+    <div key={sessionKey} className="my-7 max-w-xl text-left">
       {/* Outer Soft Glow + Slow Rotating Edge Border */}
       <div className="relative inline-flex w-full overflow-hidden rounded-xl bg-slate-200/70 p-[2px] shadow-[0_0_24px_rgba(88,204,2,0.16)]">
         {/* Slow Revolving Green Edge Highlight */}
