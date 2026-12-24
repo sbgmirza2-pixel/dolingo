@@ -6,23 +6,23 @@ const PAGE_URL = "https://duolingoplus.net/about-us";
 export const metadata = {
   title: "About Us",
   description:
-    "Welcome to DuolingoPlus.net, an independent website providing useful information about the Duolingo app and its language-learning features.",
+    "Discover DuolingoPlus.net, an independent website offering helpful Duolingo guides, app information, feature explanations, and language-learning resources for learners.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "About Us | DuolingoPlus.net",
+    title: "About Us ",
     description:
-      "Welcome to DuolingoPlus.net, an independent website providing useful information about the Duolingo app and its language-learning features.",
+      "Discover DuolingoPlus.net, an independent website offering helpful Duolingo guides, app information, feature explanations, and language-learning resources for learners.",
     url: PAGE_URL,
     siteName: "Duolingo Plus Guide",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Us | DuolingoPlus.net",
+    title: "About Us ",
     description:
-      "Welcome to DuolingoPlus.net, an independent website providing useful information about the Duolingo app and its language-learning features.",
+      "Discover DuolingoPlus.net, an independent website offering helpful Duolingo guides, app information, feature explanations, and language-learning resources for learners.",
   },
 };
 

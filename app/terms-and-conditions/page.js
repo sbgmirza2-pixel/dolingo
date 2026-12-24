@@ -6,23 +6,23 @@ const PAGE_URL = "https://duolingoplus.net/terms-and-conditions";
 export const metadata = {
   title: "Terms and Conditions",
   description:
-    "By accessing this website, you agree to follow these Terms and Conditions. If you disagree with them, please stop using the website.",
+    "Review the Terms and Conditions for using DuolingoPlus.net, including website usage, APK information, intellectual property, external links, and visitor responsibilities.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Terms and Conditions | DuolingoPlus.net",
+    title: "Terms and Conditions ",
     description:
-      "By accessing this website, you agree to follow these Terms and Conditions. If you disagree with them, please stop using the website.",
+      "Review the Terms and Conditions for using DuolingoPlus.net, including website usage, APK information, intellectual property, external links, and visitor responsibilities.",
     url: PAGE_URL,
     siteName: "Duolingo Plus Guide",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms and Conditions | DuolingoPlus.net",
+    title: "Terms and Conditions ",
     description:
-      "By accessing this website, you agree to follow these Terms and Conditions. If you disagree with them, please stop using the website.",
+      "Review the Terms and Conditions for using DuolingoPlus.net, including website usage, APK information, intellectual property, external links, and visitor responsibilities.",
   },
 };
 

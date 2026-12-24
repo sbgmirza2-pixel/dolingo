@@ -6,23 +6,23 @@ const PAGE_URL = "https://duolingoplus.net/privacy-policy";
 export const metadata = {
   title: "Privacy Policy",
   description:
-    "We respect your privacy and aim to protect the information collected when you visit our website.",
+    "Understand how DuolingoPlus.net collects, uses, and protects visitor information, including personal data and cookies. Learn about our advertising practices and your privacy choices.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Privacy Policy | DuolingoPlus.net",
+    title: "Privacy Policy",
     description:
-      "We respect your privacy and aim to protect the information collected when you visit our website.",
+      "Understand how DuolingoPlus.net collects, uses, and protects visitor information, including personal data and cookies. Learn about our advertising practices and your privacy choices.",
     url: PAGE_URL,
     siteName: "Duolingo Plus Guide",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy | DuolingoPlus.net",
+    title: "Privacy Policy ",
     description:
-      "We respect your privacy and aim to protect the information collected when you visit our website.",
+      "Understand how DuolingoPlus.net collects, uses, and protects visitor information, including personal data and cookies. Learn about our advertising practices and your privacy choices.",
   },
 };
 

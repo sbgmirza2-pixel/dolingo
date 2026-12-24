@@ -6,23 +6,23 @@ const PAGE_URL = "https://duolingoplus.net/contact-us";
 export const metadata = {
   title: "Contact Us",
   description:
-    "Have a question, suggestion, or problem with our website? We are happy to hear from you.",
+    "Contact us for questions, feedback, content suggestions, website issues, or copyright concerns. Our team is available by email to assist with your inquiries.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Contact Us | DuolingoPlus.net",
+    title: "Contact Us",
     description:
-      "Have a question, suggestion, or problem with our website? We are happy to hear from you.",
+      "Contact us for questions, feedback, content suggestions, website issues, or copyright concerns. Our team is available by email to assist with your inquiries.",
     url: PAGE_URL,
     siteName: "Duolingo Plus Guide",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | DuolingoPlus.net",
+    title: "Contact Us ",
     description:
-      "Have a question, suggestion, or problem with our website? We are happy to hear from you.",
+      "Contact us for questions, feedback, content suggestions, website issues, or copyright concerns. Our team is available by email to assist with your inquiries.",
   },
 };
 
