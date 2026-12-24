@@ -2,10 +2,30 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import DownloadTimerBox from "../../components/DownloadTimerBox";
 
+const BASE_URL = "https://duolingoplus.net";
+const PAGE_URL = `${BASE_URL}/download`;
+
 export const metadata = {
   title: "Download Duolingo APK for Android",
   description:
     "Download Duolingo APK on your Android phone and explore different language courses. Get access to short lessons, daily practice and useful learning features to improve your language skills.",
+  alternates: {
+    canonical: PAGE_URL,
+  },
+  openGraph: {
+    title: "Download Duolingo APK for Android | Duolingo Plus Guide",
+    description:
+      "Download Duolingo APK on your Android phone and explore different language courses. Get access to short lessons, daily practice and useful learning features to improve your language skills.",
+    url: PAGE_URL,
+    siteName: "Duolingo Plus Guide",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Download Duolingo APK for Android | Duolingo Plus Guide",
+    description:
+      "Download Duolingo APK on your Android phone and explore different language courses. Get access to short lessons, daily practice and useful learning features to improve your language skills.",
+  },
 };
 
 const downloadSteps = [
@@ -41,9 +61,48 @@ const downloadSteps = [
   },
 ];
 
+const howToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "How to Download and Install Duolingo APK on Android",
+  description:
+    "Step-by-step guide to download and install Duolingo APK on an Android device.",
+  step: downloadSteps.map((step, index) => ({
+    "@type": "HowToStep",
+    position: index + 1,
+    name: step.title,
+    text: step.description,
+  })),
+};
+
+const softwareSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Duolingo Plus",
+  operatingSystem: "Android 7.0+",
+  applicationCategory: "EducationalApplication",
+  softwareVersion: "6.84.4",
+  fileSize: "68MB",
+  url: PAGE_URL,
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
+};
+
 export default function DownloadPage() {
   return (
     <div className="min-h-screen bg-white text-[#1E1E1C]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
+      />
+
       <Navbar />
 
       <main className="mx-auto max-w-6xl px-4 pt-10 pb-14 sm:px-6 sm:pt-12 sm:pb-16">
@@ -81,10 +140,10 @@ export default function DownloadPage() {
               {downloadSteps.map((step, index) => (
                 <li
                   key={step.title}
-                  className="rounded-xl border border-slate-200/80 bg-[#FAFAFA] p-5 transition-colors hover:border-[#58CC02]/50"
+                  className="rounded-none border border-slate-200/80 bg-[#FAFAFA] p-5 transition-colors hover:border-[#58CC02]/50"
                 >
                   <div className="flex items-start gap-3.5">
-                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[#58CC02]/15 font-display text-[13px] font-bold text-[#46A302]">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-none bg-[#58CC02]/15 font-display text-[13px] font-bold text-[#46A302]">
                       {index + 1}
                     </span>
                     <div>

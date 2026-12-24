@@ -1,3 +1,5 @@
+
+
 export const blogCategories = [
   "All",
   "Phase 1: SEO + SERP Gaps",
@@ -6,12 +8,13 @@ export const blogCategories = [
 ];
 
 export const blogs = [
- {
-    slug: "duolingo-hearts-how-they-work-and-how-to-get-more",
-    title: "Duolingo Hearts: How They Work and How to Get More",
+{
+    slug: "duolingo-hearts-system",
+    title: "Duolingo Hearts System: How It Works and How to Get More Hearts",
     category: "Phase 1: SEO + SERP Gaps",
+    focusKeyword: "Duolingo Hearts",
     excerpt:
-      "Duolingo uses Hearts to limit the number of mistakes free users can make during lessons. Each wrong answer costs one Heart. When you run out of Hearts, you may have to stop your regular lessons until you get some back.",
+      "Learn how the Duolingo Hearts system works, why hearts are lost after mistakes, and how to earn them back. This article also covers practice lessons, heart recovery options, and unlimited Hearts with Super Duolingo.",
     sections: [
       {
         heading: "How Do Duolingo Hearts Work?",
@@ -20,10 +23,10 @@ export const blogs = [
           "When you run out of Hearts, you may have to wait before continuing your regular lessons. You can recover them through practice lessons, automatic refills or Gems if that option is available in your account.",
           "Hearts also encourage you to pay attention to your mistakes. You can review incorrect answers, understand where you went wrong and try again before moving on to new lessons.",
         ],
-      image: {
-  src: "/blog1/Hearts System.webp",
-  alt: "Duolingo hearts system Android screenshot",
-},
+        image: {
+          src: "/blog1/Hearts System.webp",
+          alt: "Duolingo hearts system Android screenshot",
+        },
       },
       {
         heading: "Why Do You Lose Hearts on Duolingo?",
@@ -53,27 +56,26 @@ export const blogs = [
           },
           {
             title: "4. Review Your Mistakes",
-            text: "Duolingo also provides activities that help you work on questions you answered incorrectly. These reviews can help you understand difficult words, correct sentence structures and avoid making the same mistakes in future lessons. Look for mistake-review activities in the Practice Hub if they are available on your account. Keep in mind that reviewing mistakes does not always restore a heart. The reward depends on the specific practice activity.",
+            text: 'Duolingo also provides activities that help you work on questions you answered incorrectly. These reviews can help you understand difficult words, correct sentence structures and avoid making the same mistakes in future lessons. Look for mistake-review activities in the <a href="/blogs/duolingo-practice-hub">Duolingo Practice Hub</a> if they are available on your account. Keep in mind that reviewing mistakes does not always restore a heart. The reward depends on the specific practice activity.',
           },
         ],
-       image: {
-  src: "/blog1/Restore Hearts.webp",
-  alt: "Duolingo restore hearts practice screen",
-},
+        image: {
+          src: "/blog1/Restore Hearts.webp",
+          alt: "Duolingo restore hearts practice screen",
+        },
       },
       {
         heading: "Does Super Duolingo Give Unlimited Hearts?",
         paragraphs: [
-          "Yes. Super Duolingo gives subscribers Unlimited Hearts, so they can make mistakes without losing Hearts or stopping their lessons. They can keep learning without waiting for Hearts to refill.",
+          'Yes. Super Duolingo gives subscribers Unlimited Hearts, so they can make mistakes without losing Hearts or stopping their lessons. They can keep learning without waiting for Hearts to refill. For a complete breakdown of how Hearts and other perks differ, read our <a href="/blogs/duolingo-free-vs-premium">Duolingo Free vs Premium</a> guide.',
           "Super Duolingo also removes ads and offers extra practice features. This lets learners focus on their lessons without regular breaks for ads or Heart recovery.",
-          "You also get the same lessons as free Duolingo users. Super does not unlock a separate set of lessons. It adds extra features to the regular Duolingo learning experience.",
+          'You also get the same lessons as free Duolingo users. Super does not unlock a separate set of lessons. It adds extra features to the regular Duolingo learning experience, whereas some third-party builds claim similar perks—see what actually works in <a href="/blogs/duolingo-mod-apk-features">Duolingo MOD APK features</a>.',
         ],
-      image: {
-  src: "/blog1/Unlimited Hearts.webp",
-  alt: "Duolingo unlimited hearts Super screen",
-},
+        image: {
+          src: "/blog1/Unlimited Hearts.webp",
+          alt: "Duolingo unlimited hearts Super screen",
+        },
       },
-
       {
         heading: "Duolingo Hearts vs Energy: What's the Difference?",
         paragraphs: [
@@ -131,12 +133,13 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-practice-hub-complete-guide-to-practice-features",
+ {
+    slug: "duolingo-practice-hub",
     title: "Duolingo Practice Hub: Complete Guide to Practice Features",
     category: "Phase 1: SEO + SERP Gaps",
+    focusKeyword: "Duolingo Practice Hub",
     excerpt:
-      "The Duolingo Practice Hub gives learners a place to review what they have already studied and work on specific language skills. Instead of following the regular learning path, you can choose practice sessions for mistakes, vocabulary, speaking, and listening.",
+      "Explore the Duolingo Practice Hub and its different learning activities. Learn how to review mistakes, improve speaking and listening skills, build vocabulary, and use available practice options to strengthen your language skills.",
     sections: [
       {
         heading: "What Is the Duolingo Practice Hub?",
@@ -170,7 +173,7 @@ export const blogs = [
         items: [
           {
             title: "1. Mistakes: Review Your Wrong Answers",
-            text: "The Mistakes section lets you review errors from previous lessons. It brings back questions you answered incorrectly so you can try them again and work on the areas where you need more practice. For example, if you often choose the wrong word in a sentence, a review exercise can help you recognize the correct answer. Read each question carefully instead of rushing through the session. Pay attention to repeated errors so you know which topics need more attention.",
+            text: 'The Mistakes section lets you review errors from previous lessons. It brings back questions you answered incorrectly so you can try them again and work on the areas where you need more practice. For example, if you often choose the wrong word in a sentence, a review exercise can help you recognize the correct answer. Read each question carefully instead of rushing through the session. Pay attention to repeated errors so you know which topics need more attention. Reviewing past errors also works well alongside the <a href="/blogs/duolingo-hearts-system">Duolingo Hearts System</a> when you are trying to recover lost Hearts through practice.',
           },
           {
             title: "2. Words: Practice Your Vocabulary",
@@ -178,7 +181,7 @@ export const blogs = [
           },
           {
             title: "3. Speak: Improve Your Speaking Practice",
-            text: "The Speak section gives you practice sessions built around speaking exercises. You may hear a phrase or see a sentence and need to say it aloud using your phone's microphone. These exercises give you more chances to speak the language you are studying. Try saying the full sentence clearly rather than rushing through it. You can use this section to review familiar phrases and get more comfortable speaking out loud.",
+            text: 'The Speak section gives you practice sessions built around speaking exercises. You may hear a phrase or see a sentence and need to say it aloud using your phone\'s microphone. These exercises give you more chances to speak the language you are studying. Try saying the full sentence clearly rather than rushing through it. For a closer look at voice and audio tools, read our guide on <a href="/blogs/duolingo-speaking-listening">Duolingo speaking and listening practice</a>.',
           },
           {
             title: "4. Listen: Train Your Listening Skills",
@@ -197,7 +200,7 @@ export const blogs = [
         heading: "Is the Duolingo Practice Hub Free?",
         paragraphs: [
           "Yes. Duolingo made its main Practice tab skill lessons available to all learners for free. This includes Mistakes, Words, Speak, and Listen practice on iOS and Android.",
-          "You do not need Super Duolingo to access these main practice options. Some separate features, such as Max conversation tools, still require the relevant subscription. Older articles may describe the Practice Hub as a paid feature, but that information does not reflect the current free access announcement.",
+          'You do not need Super Duolingo to access these main practice options. Some separate features, such as Max conversation tools, still require the relevant subscription. To compare free access with <a href="/blogs/duolingo-free-vs-premium">Super Duolingo practice features</a>, check our full comparison guide. Older articles may describe the Practice Hub as a paid feature, but that information does not reflect the current free access announcement.',
         ],
       },
       {
@@ -257,12 +260,13 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-plus-vs-super-duolingo-whats-the-difference",
+ {
+    slug: "duolingo-plus-vs-super",
     title: "Duolingo Plus vs Super Duolingo: What's the Difference?",
     category: "Phase 1: SEO + SERP Gaps",
+    focusKeyword: "Duolingo Plus vs Super",
     excerpt:
-      "Duolingo has changed the name and design of its paid subscription over the years. If you used the app a few years ago, you may remember a premium plan called Duolingo Plus. Today, the same subscription is known as Super Duolingo.",
+      "Duolingo Plus was the old name for Super Duolingo, but many users still search for the original subscription. Learn when the name changed, what features Super offers, and how the old Plus subscription compares with the current plan.",
     sections: [
       {
         heading: "Duolingo Plus vs Super Duolingo: Main Difference",
@@ -306,7 +310,7 @@ export const blogs = [
       {
         heading: "Super Duolingo Features Today",
         paragraphs: [
-          "Super Duolingo offers several features that give subscribers more ways to study and review lessons. Its current benefits go beyond the original Plus experience. Duolingo may also update these features as the app changes.",
+          'Super Duolingo offers several features that give subscribers more ways to study and review lessons. Its current benefits go beyond the original Plus experience, and unlike unofficial claims around <a href="/blogs/duolingo-mod-apk-features">Duolingo MOD APK features</a>, an official subscription applies directly to your account and stays in sync across devices. Duolingo may also update these features as the app changes.',
         ],
         image: {
           src: "/blog3/Super%20Subscription%20Features.webp",
@@ -352,7 +356,7 @@ export const blogs = [
         heading: "Does Super Duolingo Offer Different Lessons?",
         paragraphs: [
           "No. Super Duolingo does not provide a completely separate set of language courses. Duolingo makes its core course content available to both free and paid learners.",
-          "The main difference is in the subscription benefits. Super removes regular ads, provides unlimited Hearts, and offers additional practice options. Learners still follow the same core course structure rather than receiving a separate set of premium lessons.",
+          'The main difference is in the subscription benefits. Super removes regular ads, provides unlimited Hearts, and offers additional practice options. Learners still follow the same core course structure rather than receiving a separate set of premium lessons. For a full side-by-side breakdown, check our <a href="/blogs/duolingo-free-vs-premium">Duolingo Free vs Premium</a> comparison.',
         ],
       },
       {
@@ -389,12 +393,13 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-free-vs-premium-all-major-differences-explained",
+ {
+    slug: "duolingo-free-vs-premium",
     title: "Duolingo Free vs Premium: All Major Differences Explained",
     category: "Phase 1: SEO + SERP Gaps",
+    focusKeyword: "Duolingo Free vs Premium",
     excerpt:
-      "Duolingo lets users learn languages without paying for a subscription. You can complete lessons, practise new words, improve your listening skills, and track your daily progress with a free account.",
+      "Compare Duolingo's free version with its paid Super subscription to see what changes with a premium account. This article covers ads, Hearts, practice tools, learning features, and other differences to help you understand both options.",
     sections: [
       {
         heading: "Duolingo Free vs Premium: Main Differences",
@@ -455,11 +460,11 @@ export const blogs = [
           },
           {
             title: "3. Limited Hearts",
-            text: "Hearts are used to manage mistakes during lessons. When you answer incorrectly, you may lose a Heart. Once your Hearts run out, you need to use available recovery options, such as completing practice activities or waiting for them to refill, before continuing regular lessons.",
+            text: 'Hearts are used to manage mistakes during lessons. When you answer incorrectly, you may lose a Heart. Once your Hearts run out, you need to use available recovery options, such as completing practice activities or waiting for them to refill, before continuing regular lessons. For a full breakdown of limits and refills, see our <a href="/blogs/duolingo-hearts-system">Duolingo Hearts System</a> guide.',
           },
           {
             title: "4. Free Practice Tab",
-            text: "The Practice tab is available to free learners on both Android and iOS. It provides activities for reviewing mistakes, studying vocabulary, and improving speaking and listening skills. You can open it through the barbell icon on the home screen or find it under the additional menu. These activities were previously limited to certain paid subscribers, but Duolingo has expanded access to free users. You do not need Super just to open the Practice tab or use its basic skill lessons.",
+            text: 'The Practice tab is available to free learners on both Android and iOS. It provides activities for reviewing mistakes, studying vocabulary, and improving speaking and listening skills. You can open it through the barbell icon on the home screen or find it under the additional menu. These activities were previously limited to certain paid subscribers, but Duolingo has expanded access to free users. You do not need Super just to open the Practice tab or use its basic skill lessons—learn more in our <a href="/blogs/duolingo-practice-hub">Duolingo Practice Hub</a> guide.',
           },
           {
             title: "5. Progress and Daily Streaks",
@@ -470,7 +475,7 @@ export const blogs = [
       {
         heading: "What Does Super Duolingo Offer?",
         paragraphs: [
-          "Super Duolingo is the official paid subscription that adds benefits to the regular Duolingo experience. It is designed for learners who want fewer interruptions and more flexibility when completing lessons.",
+          'A <a href="/blogs/duolingo-plus-vs-super">Super Duolingo subscription</a> (formerly known as Duolingo Plus) is the official paid plan that adds benefits to the regular Duolingo experience. It is designed for learners who want fewer interruptions and more flexibility when completing lessons.',
         ],
         image: {
           src: "/blog4/Unlimited%20Hearts.webp",
@@ -512,7 +517,7 @@ export const blogs = [
         paragraphs: [
           "Super can be worth paying for if you use Duolingo regularly and want fewer interruptions. Unlimited Hearts remove the usual mistake limit, while ad-free learning lets you move between lessons without regular advertisements.",
           "The extra personalized practice options and unlimited Legendary attempts may also be useful if you spend more time reviewing completed lessons. The Family Plan can be another option for people who want to share premium access with up to five others.",
-          "However, paying for Super does not unlock a completely different language course. Both versions provide the same core lessons, so the decision mainly depends on whether you need the additional subscription benefits. If you are happy with the free experience, there is no requirement to upgrade. You can continue using Duolingo without a paid plan.",
+          'However, paying for Super does not unlock a completely different language course. Both versions provide the same core lessons, so the decision mainly depends on whether you need the additional subscription benefits. If you are looking for unofficial alternatives instead, see what actually works in our <a href="/blogs/duolingo-mod-apk-features">Duolingo MOD APK features</a> breakdown. If you are happy with the free experience, there is no requirement to upgrade. You can continue using Duolingo without a paid plan.',
         ],
       },
       {
@@ -554,17 +559,18 @@ export const blogs = [
     ],
   },
 {
-    slug: "duolingo-mod-apk-features-and-limitations-what-actually-works",
+    slug: "duolingo-mod-apk-features",
     title: "Duolingo MOD APK Features and Limitations: What Actually Works?",
     category: "Phase 1: SEO + SERP Gaps",
+    focusKeyword: "Duolingo MOD APK Features",
     excerpt:
-      "Duolingo MOD APK versions are often advertised with premium features, unlimited Hearts, no advertisements, and unlocked subscription benefits. These claims attract Android users who want to access more features without purchasing a subscription.",
+      "Explore the features claimed by Duolingo MOD APK versions and understand which ones work in practice. Learn about unlocked features, ad removal, unlimited Hearts, online lessons, account syncing, subscription checks, and common limitations.",
     sections: [
       {
         heading: "What Is Duolingo MOD APK?",
         paragraphs: [
           "Duolingo MOD APK is an unofficial, modified version of the original Android application. A third party changes the app package and may advertise additional features that are not available in the regular free experience.",
-          "These modifications are commonly promoted as a way to access premium-style benefits without purchasing a Super subscription. Some download pages advertise unlimited Hearts, an ad-free experience, unlocked features, and other changes.",
+          'These modifications are commonly promoted as a way to access premium-style benefits without purchasing a Super subscription. Some download pages advertise unlimited Hearts, an ad-free experience, unlocked features, and other changes—see our <a href="/blogs/duolingo-free-vs-premium">Duolingo Free vs Premium</a> guide for how official plans compare.',
           "However, a modified application does not automatically provide an official Duolingo subscription. Its actual behaviour depends on what was changed in that particular APK and how the modified app communicates with Duolingo's online services.",
         ],
       },
@@ -666,7 +672,7 @@ export const blogs = [
         items: [
           {
             title: "1. Login and Connection Problems",
-            text: "A modified application may fail to connect to Duolingo's services. This can cause login errors, loading screens, or problems opening lessons. Changes made by Duolingo can also affect compatibility.",
+            text: 'A modified application may fail to connect to Duolingo\'s services. This can cause login errors, loading screens, or problems opening lessons. Changes made by Duolingo can also affect compatibility—see our <a href="/blogs/duolingo-login-problems">Duolingo login problems</a> troubleshooting guide if you run into sign-in errors.',
           },
           {
             title: "2. Features May Stop Working",
@@ -678,11 +684,11 @@ export const blogs = [
           },
           {
             title: "4. Security and Privacy Risks",
-            text: "Downloading APK files from unknown websites can expose your device and personal information to security risks. A modified package may contain malware, spyware, unwanted code, or additional components that were not part of the original application. Some files may also request unnecessary permissions, such as access to contacts, files, or other device information that a language-learning app does not normally need for its basic functions. Granting these permissions without checking them can expose private data. A download page claiming that an APK is safe does not prove that the file has been checked properly. Even a file that installs without showing an error may contain unwanted code. Google Play Protect can scan applications and warn about potentially harmful software, including some apps installed from outside Google Play. Keep it enabled and pay attention to security warnings.",
+            text: 'Downloading APK files from unknown websites can expose your device and personal information to security risks. A modified package may contain malware, spyware, unwanted code, or additional components that were not part of the original application. Some files may also request unnecessary permissions, such as access to contacts, files, or other device information that a language-learning app does not normally need for its basic functions. Granting these permissions without checking them can expose private data. A download page claiming that an APK is safe does not prove that the file has been checked properly. Even a file that installs without showing an error may contain unwanted code. Google Play Protect can scan applications and warn about potentially harmful software, including some apps installed from outside Google Play. Keep it enabled and pay attention to security warnings—read more in our <a href="/blogs/duolingo-apk-safety">Duolingo APK safety and privacy</a> guide.',
           },
           {
             title: "5. No Official Support",
-            text: "Duolingo does not provide official support for third-party modified applications. If a modified version crashes, stops connecting, or loses compatibility, you may have to return to the official application to continue learning.",
+            text: 'Duolingo does not provide official support for third-party modified applications. If a modified version crashes, stops connecting, or loses compatibility, you may have to return to the official application to continue learning—check <a href="/blogs/update-duolingo-apk">How to Update Duolingo APK</a> for safe version transitions.',
           },
         ],
       },
@@ -733,11 +739,12 @@ export const blogs = [
     ],
   },
  {
-    slug: "duolingo-streak-how-daily-progress-works",
+    slug: "duolingo-streak",
     title: "Duolingo Streak: How Daily Progress Works",
     category: "Phase 2: Supporting Features & Learning Guides",
+    focusKeyword: "Duolingo Streak",
     excerpt:
-      "Duolingo uses Streaks to encourage learners to practise a language every day. A Streak counts how many consecutive days you complete at least one lesson.",
+      "Learn how Duolingo Streaks track your daily learning activity and help you stay consistent. This article explains Streak Freeze, missed days, streak repair options, and how to check your progress on the streak calendar.",
     sections: [
       {
         heading: "What Is a Duolingo Streak?",
@@ -754,14 +761,14 @@ export const blogs = [
         heading: "How Does Daily Streak Progress Work?",
         paragraphs: [
           "Duolingo follows your daily activity using your device's date and time settings. Once you complete a qualifying lesson, that day is recorded in your Streak calendar.",
-          "You do not need to complete several lessons every day. One completed lesson is enough to maintain your daily progress. However, simply opening the app or checking your profile does not count as completing a lesson.",
+          'You do not need to complete several lessons every day. One completed lesson is enough to maintain your daily progress, and lessons also tie into <a href="/blogs/duolingo-xp-leaderboards">Duolingo XP and Leaderboards</a> rewards. However, simply opening the app or checking your profile does not count as completing a lesson.',
         ],
       },
       {
         heading: "What Is Streak Freeze?",
         paragraphs: [
           "Streak Freeze protects your existing Streak when you miss a day of practice. You need to purchase and equip it before the missed day. If you have an available Streak Freeze, Duolingo can use it to protect your progress automatically.",
-          "You can usually purchase Streak Freezes from the Shop using Gems. The number you can equip may depend on your account and current app version. Remember that a Freeze is protection for a future missed day, not a way to recover an already lost Streak.",
+          'You can usually purchase Streak Freezes from the Shop using Gems. The number you can equip may depend on your account and current app version—see <a href="/blogs/duolingo-free-vs-premium">Duolingo Free vs Premium</a> for plan-level differences. Remember that a Freeze is protection for a future missed day, not a way to recover an already lost Streak.',
         ],
         image: {
           src: "/blog6/Streak%20Freeze%20Shop.webp",
@@ -841,12 +848,13 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-xp-and-leaderboards-how-they-work",
+{
+    slug: "duolingo-xp-leaderboards",
     title: "Duolingo XP and Leaderboards: How They Work",
     category: "Phase 2: Supporting Features & Learning Guides",
+    focusKeyword: "Duolingo XP",
     excerpt:
-      "Duolingo uses XP points to track learning activity and encourage users to complete more lessons. You earn XP when you finish exercises, practise skills, and take part in different learning activities.",
+      "Find out how Duolingo XP works and how you earn points through lessons and other activities. Learn about leagues, leaderboards, daily quests, rewards, and friend challenges that let you compare your progress with other learners.",
     sections: [
       {
         heading: "What Is XP in Duolingo?",
@@ -875,7 +883,7 @@ export const blogs = [
           },
           {
             title: "2. Take Timed Challenges",
-            text: "Duolingo offers activities such as Match Madness and Ramp Up in supported app versions. These challenges test your speed and knowledge while giving you opportunities to earn additional XP.",
+            text: 'Duolingo offers activities such as Match Madness and Ramp Up in supported app versions. These challenges test your speed and knowledge while giving you opportunities to earn additional XP—alongside harder unit reviews like <a href="/blogs/duolingo-legendary-levels">Duolingo Legendary Levels</a>.',
           },
           {
             title: "3. Complete Practice Activities",
@@ -891,7 +899,7 @@ export const blogs = [
         heading: "What Are Duolingo Leaderboards?",
         paragraphs: [
           "Leaderboards allow learners to compete against other users in weekly leagues. Your position depends on the XP you earn during the competition period.",
-          "The weekly competition normally begins on Sunday according to your device's local time. You can see your ranking and compare your progress with other participants through the Leaderboard section.",
+          'The weekly competition normally begins on Sunday according to your device\'s local time. You can see your ranking and compare your progress with other participants through the Leaderboard section, which pairs naturally with your daily <a href="/blogs/duolingo-streak">Duolingo Streak</a>.',
         ],
         image: {
           src: "/blog7/Lesson%20Path%20Progress.webp",
@@ -979,11 +987,12 @@ export const blogs = [
     ],
   },
  {
-    slug: "duolingo-legendary-levels-how-they-work",
+    slug: "duolingo-legendary-levels",
     title: "Duolingo Legendary Levels: How They Work",
     category: "Phase 2: Supporting Features & Learning Guides",
+    focusKeyword: "Duolingo Legendary Levels",
     excerpt:
-      "Duolingo Legendary Levels are extra challenges that let you review course material after completing regular lessons. They give you another chance to test your understanding of vocabulary, grammar, and sentence structure.",
+      "Learn what Legendary Levels are and how they differ from regular Duolingo lessons. This article covers Legendary challenges, completion requirements, Hearts, available attempts, and what happens when you make mistakes during a challenge.",
     sections: [
       {
         heading: "What Are Duolingo Legendary Levels?",
@@ -1022,7 +1031,7 @@ export const blogs = [
         paragraphs: [
           "Hearts and attempts are two things learners should understand before starting a challenge.",
           "Hearts represent the mistake limit used in parts of Duolingo's learning experience. If your account has limited Hearts, incorrect answers may affect your ability to continue certain activities.",
-          "Attempts refer to how many times you can retry a Legendary challenge. Free users may have a limited number of attempts, while Super subscribers receive unlimited Legendary attempts. These systems are not the same. Having another attempt does not necessarily mean your Hearts are restored.",
+          'Attempts refer to how many times you can retry a Legendary challenge. Free users may have a limited number of attempts, while Super subscribers receive unlimited Legendary attempts—see <a href="/blogs/duolingo-free-vs-premium">Duolingo Free vs Premium</a> for how those plan limits compare. These systems are not the same. Having another attempt does not necessarily mean your Hearts are restored.',
         ],
       },
       {
@@ -1045,7 +1054,7 @@ export const blogs = [
       {
         heading: "What Happens When You Complete Legendary?",
         paragraphs: [
-          "After completing the required challenges, the unit receives Legendary status. You can then continue through your learning path or revisit other completed units.",
+          'After completing the required challenges, the unit receives Legendary status and adds to your overall <a href="/blogs/duolingo-xp-leaderboards">Duolingo XP and Leaderboards</a> progress. You can then continue through your learning path or revisit other completed units.',
           "Legendary completion is a way to review older material, but it does not mean you have permanently mastered every word or grammar rule. Revisiting the material later can still be useful.",
         ],
         image: {
@@ -1099,12 +1108,13 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-languages-and-courses-what-can-you-learn",
+ {
+    slug: "duolingo-languages-courses",
     title: "Duolingo Languages and Courses: What Can You Learn?",
     category: "Phase 2: Supporting Features & Learning Guides",
+    focusKeyword: "Duolingo Languages",
     excerpt:
-      "Duolingo offers language courses for people who want to learn a new language or improve their existing skills. You can choose from popular options such as English, Spanish, French, German, Japanese, and many others.",
+      "Discover the languages and courses available on Duolingo, from popular choices like Spanish, French, and German to Japanese and other learning options. Learn how courses are organized and what subjects you can study through the app.",
     sections: [
       {
         heading: "What Languages Are Available on Duolingo?",
@@ -1210,7 +1220,7 @@ export const blogs = [
       {
         heading: "How Do Duolingo Courses Work?",
         paragraphs: [
-          "Duolingo organizes lessons into a learning path made up of units and activities. You complete lessons to move forward and review previously studied material along the way. The exact activities depend on the language and course.",
+          'Duolingo organizes lessons into a learning path made up of units and activities. You complete lessons to move forward and review previously studied material along the way, including voice and audio drills covered in <a href="/blogs/duolingo-speaking-listening">Duolingo speaking and listening practice</a>. The exact activities depend on the language and course.',
         ],
         bullets: [
           "Translating words and sentences.",
@@ -1226,7 +1236,7 @@ export const blogs = [
         heading: "Can You Learn Multiple Languages on Duolingo?",
         paragraphs: [
           "Yes. You can add more than one language course to your account and switch between them when needed.",
-          "Your progress is tracked separately for each course. This means you can study Spanish and Japanese using the same account without combining their learning progress. However, studying several languages at once requires a regular schedule. Spending enough time on each course can help you remember what you have learned.",
+          'Your progress is tracked separately for each course. This means you can study Spanish and Japanese using the same account without combining their learning progress. However, studying several languages at once requires a regular schedule—using the <a href="/blogs/duolingo-practice-hub">Duolingo Practice Hub</a> can help you review each course without losing momentum.',
         ],
       },
       {
@@ -1281,18 +1291,19 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-speaking-and-listening-practice-features-explained",
+ {
+    slug: "duolingo-speaking-listening",
     title: "Duolingo Speaking and Listening Practice: Features Explained",
     category: "Phase 2: Supporting Features & Learning Guides",
+    focusKeyword: "Duolingo Speaking Practice",
     excerpt:
-      "Duolingo includes speaking and listening exercises to help learners understand spoken language and practise saying words and sentences. These activities appear throughout supported courses and give users different ways to work on pronunciation and listening skills.",
+      "Explore Duolingo's speaking and listening exercises, including pronunciation tests, audio lessons, speaking tasks, and AI-powered conversations. Learn how Video Call and Duolingo Max features work and which courses and subscription plans support them.",
     sections: [
       {
         heading: "What Is Speaking Practice in Duolingo?",
         paragraphs: [
           "Speaking practice lets you answer questions by saying words or sentences aloud. Instead of typing every response, you can use the microphone option when it appears in a lesson.",
-          "The app processes your speech and checks whether your spoken answer matches the expected response. This gives you an opportunity to practise pronunciation and become more comfortable saying words in your target language.",
+          'The app processes your speech and checks whether your spoken answer matches the expected response across supported <a href="/blogs/duolingo-languages-courses">Duolingo languages and courses</a>. This gives you an opportunity to practise pronunciation and become more comfortable saying words in your target language.',
         ],
       },
       {
@@ -1351,7 +1362,7 @@ export const blogs = [
       {
         heading: "How to Practise Speaking and Listening",
         paragraphs: [
-          "The Practice tab is available to free learners, although individual activities can vary. The exact menu layout may differ between app versions and devices.",
+          'The <a href="/blogs/duolingo-practice-hub">Duolingo Practice Hub</a> is available to free learners, although individual activities can vary. The exact menu layout may differ between app versions and devices.',
         ],
         bullets: [
           "1. Open Duolingo.",
@@ -1384,7 +1395,7 @@ export const blogs = [
       {
         heading: "Microphone Permissions for Speaking Practice",
         paragraphs: [
-          "Duolingo needs microphone access when you use speaking exercises or voice conversations. If speaking activities do not work, check your phone settings. Only enable microphone access when you want to use voice-based activities. You can review or change this permission later.",
+          'Duolingo needs microphone access when you use speaking exercises or voice conversations. If speaking activities do not work, check your phone settings. Only enable microphone access when you want to use voice-based activities—and if you ever install third-party builds, review <a href="/blogs/duolingo-apk-safety">Duolingo APK permissions</a> and privacy risks carefully. You can review or change this permission later.',
         ],
         bullets: [
           "On Android:",
@@ -1442,12 +1453,13 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "how-to-install-duolingo-apk-on-android",
+ {
+    slug: "install-duolingo-apk",
     title: "How to Install Duolingo APK on Android",
     category: "Phase 3: Download, Troubleshooting & Trust",
+    focusKeyword: "Install Duolingo APK",
     excerpt:
-      "Installing Duolingo APK on an Android phone allows you to install the application using an APK file instead of downloading it directly from Google Play. This method can be useful when you have a compatible APK file and want to install it manually.",
+      "Follow the steps to install Duolingo APK on an Android phone. Learn about downloading the APK file, checking Android requirements, allowing installation from unknown sources, completing the setup, and signing in to your account.",
     sections: [
       {
         heading: "What Is Duolingo APK?",
@@ -1473,7 +1485,7 @@ export const blogs = [
       {
         heading: "How to Download Duolingo APK",
         paragraphs: [
-          "Check the file name and size before continuing. Avoid opening files that have unexpected extensions or come from suspicious download buttons.",
+          'Check the file name and size before continuing. Avoid opening files that have unexpected extensions or come from suspicious download buttons—review <a href="/blogs/duolingo-apk-safety">Duolingo APK safety</a> before installing files from outside Google Play.',
         ],
         image: {
           src: "/blog11/Downloaded%20APK%20in%20Android%20Files.webp",
@@ -1508,7 +1520,7 @@ export const blogs = [
       {
         heading: "How to Install Duolingo APK",
         paragraphs: [
-          "Once the file is downloaded and the required permission is enabled, follow these steps. If Android displays a security warning, review it carefully rather than ignoring it automatically.",
+          'Once the file is downloaded and the required permission is enabled, follow these steps. If Android displays a security warning, review it carefully rather than ignoring it automatically—and if the setup fails, check our guide on <a href="/blogs/duolingo-apk-not-installing">Duolingo APK installation problems</a>.',
         ],
         image: {
           src: "/blog11/Android%20Install%20Confirmation.webp",
@@ -1528,7 +1540,7 @@ export const blogs = [
       {
         heading: "How to Log In After Installation",
         paragraphs: [
-          "After installing Duolingo, open the app and select the option to sign in to an existing account. Enter your registered email or username and password. You can also use a supported sign-in method if it is linked to your account.",
+          'After installing Duolingo, open the app and select the option to sign in to an existing account. Enter your registered email or username and password. You can also use a supported sign-in method if it is linked to your account—if sign-in fails, see our <a href="/blogs/duolingo-login-problems">Duolingo login problems</a> guide.',
           "If you are a new user, select the account creation option and follow the instructions. Avoid creating another account accidentally if you already have saved learning progress.",
         ],
       },
@@ -1575,17 +1587,18 @@ export const blogs = [
       },
     ],
   },
- {
-    slug: "duolingo-apk-not-installing-common-problems-and-fixes",
+{
+    slug: "duolingo-apk-not-installing",
     title: "Duolingo APK Not Installing: Common Problems and Fixes",
     category: "Phase 3: Download, Troubleshooting & Trust",
+    focusKeyword: "Duolingo APK Not Installing",
     excerpt:
-      "Sometimes an Android phone refuses to install Duolingo APK even after the file has finished downloading. You may see messages such as App Not Installed, Installation Failed, or a warning that the package conflicts with an existing application.",
+      "Having trouble installing Duolingo APK on your Android device? Explore common causes such as signature conflicts, insufficient storage, incompatible Android versions, and installation errors, along with practical ways to fix them.",
     sections: [
       {
         heading: "Why Is Duolingo APK Not Installing?",
         paragraphs: [
-          "There is no single cause for every installation problem. The issue may come from the APK file, your Android version, an existing Duolingo installation, or available device storage.",
+          'There is no single cause for every installation problem. The issue may come from the APK file, your Android version, an existing Duolingo installation, or available device storage—for the standard setup flow, see <a href="/blogs/install-duolingo-apk">How to Install Duolingo APK on Android</a>.',
         ],
         bullets: [
           "The APK download is incomplete.",
@@ -1602,11 +1615,10 @@ export const blogs = [
         paragraphs: [
           "Before downloading another file, check the reason for the installation failure. Different errors need different solutions, and removing the wrong app or changing system settings can create more problems.",
         ],
-        
         items: [
           {
             title: "Fix 1: Check the Downloaded APK File",
-            text: "A damaged or incomplete APK may fail during installation. Try downloading the file again from a trusted source. Check that the download has finished and that the file has an APK extension. Do not rename an unrelated file to apk or try to install a file that your browser could not download properly.",
+            text: 'A damaged or incomplete APK may fail during installation. Try downloading the file again from a trusted source and run proper <a href="/blogs/duolingo-apk-safety">Duolingo APK safety checks</a> first. Check that the download has finished and that the file has an APK extension. Do not rename an unrelated file to apk or try to install a file that your browser could not download properly.',
           },
           {
             title: "Fix 2: Check Available Storage",
@@ -1618,7 +1630,7 @@ export const blogs = [
           },
           {
             title: "Fix 4: Resolve Signature or Package Conflicts",
-            text: "One common problem occurs when the installed Duolingo application and downloaded APK have different signing certificates. Android may refuse to install the new file over the existing app because the signatures do not match. If you see this error: 1. Check whether Duolingo is already installed. 2. Confirm where the existing app came from. 3. Make sure your learning progress is linked to your Duolingo account. 4. Prefer updating through the same trusted source. 5. Do not uninstall the existing app until you understand the possible data loss. A different signature cannot normally be fixed by clearing cache or restarting the phone.",
+            text: 'One common problem occurs when the installed Duolingo application and downloaded APK have different signing certificates. Android may refuse to install the new file over the existing app because the signatures do not match. If you see this error: 1. Check whether Duolingo is already installed. 2. Confirm where the existing app came from. 3. Make sure your learning progress is linked to your Duolingo account. 4. Prefer updating through the same trusted source—see <a href="/blogs/update-duolingo-apk">How to Update Duolingo APK</a> for safe version upgrades. 5. Do not uninstall the existing app until you understand the possible data loss. A different signature cannot normally be fixed by clearing cache or restarting the phone.',
           },
           {
             title: "Fix 5: Allow Installation from the Selected Source",
@@ -1681,18 +1693,19 @@ export const blogs = [
       },
     ],
   },
-  {
-    slug: "duolingo-login-problems-causes-and-solutions",
+ {
+    slug: "duolingo-login-problems",
     title: "Duolingo Login Problems: Causes and Solutions",
     category: "Phase 3: Download, Troubleshooting & Trust",
+    focusKeyword: "Duolingo Login Problems",
     excerpt:
-      "Duolingo login problems can prevent you from opening your account, continuing lessons, or accessing saved learning progress. Sometimes the app rejects your password, gets stuck on the login screen, or fails when you try to sign in with Google.",
+      "Having trouble accessing your Duolingo account? Learn how to deal with login errors, Google sign-in issues, forgotten passwords, internet connection problems, and account syncing difficulties on Android devices.",
     sections: [
       {
         heading: "Why Can't I Log In to Duolingo?",
         paragraphs: [
           "Duolingo login problems can prevent you from opening your account, continuing lessons, or accessing saved learning progress. Sometimes the app rejects your password, gets stuck on the login screen, or fails when you try to sign in with Google. These problems may be related to incorrect account details, internet issues, or temporary app errors.",
-          "Before creating a new account, check whether you are using the same email address or sign-in method connected to your original profile. This is important because creating another account may make it look like your previous learning progress has disappeared.",
+          'Before creating a new account, check whether you are using the same email address or sign-in method connected to your original profile—even after you <a href="/blogs/install-duolingo-apk">Install Duolingo APK on Android</a>. This is important because creating another account may make it look like your previous learning progress has disappeared.',
         ],
         image: {
           src: "/blog13/Duolingo%20Login%20Screen.webp",
@@ -1737,7 +1750,7 @@ export const blogs = [
           },
           {
             title: "Fix 5: Update the Duolingo App",
-            text: "An older application may have bugs or compatibility problems that affect login. Open Google Play, search for Duolingo, and check whether an update is available. Install the update and try signing in again. If you installed the app manually, make sure the replacement version is compatible with your existing installation.",
+            text: 'An older application may have bugs or compatibility problems that affect login. Open Google Play, search for Duolingo, and check whether an update is available. Install the update and try signing in again. If you installed the app manually, follow <a href="/blogs/update-duolingo-apk">Update Duolingo APK</a> so the replacement version stays compatible with your existing installation.',
           },
           {
             title: "Fix 6: Clear Duolingo App Cache",
@@ -1752,7 +1765,7 @@ export const blogs = [
       {
         heading: "What If Duolingo Still Does Not Let You Log In?",
         paragraphs: [
-          "If the usual steps do not work, use the official Duolingo Help Center. Provide the email address connected to your account and explain the error you are receiving. Do not share your password with anyone claiming to offer account recovery.",
+          'If the usual steps do not work, use the official Duolingo Help Center. Provide the email address connected to your account and explain the error you are receiving—also keep in mind <a href="/blogs/duolingo-mod-apk-features">Duolingo MOD APK limitations</a>, since unofficial builds often break sign-in and account syncing. Do not share your password with anyone claiming to offer account recovery.',
         ],
         image: {
           src: "/blog13/Forgot%20Password%20Screen.webp",
@@ -1789,12 +1802,13 @@ export const blogs = [
       },
     ],
   },
- {
-    slug: "how-to-update-duolingo-apk-on-android",
+{
+    slug: "update-duolingo-apk",
     title: "How to Update Duolingo APK on Android",
     category: "Phase 3: Download, Troubleshooting & Trust",
+    focusKeyword: "Update Duolingo APK",
     excerpt:
-      "Updating Duolingo APK on Android helps you access newer app versions, bug fixes, and available features. An outdated application may also experience loading problems, login errors, or compatibility issues with newer Android versions.",
+      "Learn how to update Duolingo APK to a newer version without losing access to your account. This article covers the update process, older versions, signature conflicts, and common errors that can prevent an app from updating.",
     sections: [
       {
         heading: "Why Should You Update Duolingo APK?",
@@ -1840,7 +1854,7 @@ export const blogs = [
       {
         heading: "How to Update Duolingo APK Manually",
         paragraphs: [
-          "If you use manual APK installation, follow these steps. Android may install the new version over the existing application if the package and signing certificate are compatible.",
+          'If you use manual APK installation, follow these steps—see <a href="/blogs/install-duolingo-apk">How to Install Duolingo APK</a> for the full initial setup. Android may install the new version over the existing application if the package and signing certificate are compatible.',
         ],
         image: {
           src: "/blog14/APK%20Update%20Installation.webp",
@@ -1869,7 +1883,7 @@ export const blogs = [
       {
         heading: "Why Is Duolingo APK Update Not Installing?",
         paragraphs: [
-          "An update can fail for several reasons.",
+          'An update can fail for several reasons—if a build refuses to install, check our <a href="/blogs/duolingo-apk-not-installing">Duolingo APK Not Installing</a> troubleshooting guide.',
         ],
         image: {
           src: "/blog14/App%20Update%20Failed%20Error.webp",
@@ -1901,9 +1915,8 @@ export const blogs = [
       {
         heading: "How to Fix Duolingo Update Errors",
         paragraphs: [
-          "Avoid uninstalling your current application immediately, especially if you have not confirmed that your account progress is saved.",
+          'Avoid uninstalling your current application immediately, especially if you have not confirmed that your account progress is saved, and always verify <a href="/blogs/duolingo-apk-safety">Duolingo APK safety and security</a> before replacing an existing build.',
         ],
-       
         bullets: [
           "Restart your Android phone.",
           "Check available storage.",
@@ -1944,25 +1957,26 @@ export const blogs = [
       },
     ],
   },
- {
-    slug: "duolingo-apk-safety-permissions-and-privacy-what-to-know",
+{
+    slug: "duolingo-apk-safety",
     title: "Duolingo APK Safety, Permissions and Privacy: What to Know",
     category: "Phase 3: Download, Troubleshooting & Trust",
+    focusKeyword: "Duolingo APK Safety",
     excerpt:
-      "Downloading Duolingo APK from outside Google Play requires some attention to security and privacy. An APK file may look like the original application, but its source and contents are not automatically verified just because it has the Duolingo name or logo.",
+      "Understand the safety and privacy risks of installing Duolingo APK files from third-party sources. Learn how to check app permissions, scan APK files for malware, protect your account, and understand the possible risks of modified applications.",
     sections: [
       {
         heading: "Is Duolingo APK Safe to Download?",
         paragraphs: [
           "The safety of an APK depends on the actual file and its source. An official application obtained through a trusted distribution channel is generally a safer choice than an unknown modified package.",
-          "Third-party download websites may host different versions of the same application. Some files may be outdated, repackaged, or changed without the original developer's approval.",
+          'Third-party download websites may host different versions of the same application. Some files may be outdated, repackaged, or changed without the original developer\'s approval—if you sideload, follow <a href="/blogs/install-duolingo-apk">How to Install Duolingo APK on Android</a> carefully.',
           "A website's claim that an APK is safe does not prove that the file has been properly checked. You should review the source and security information before installing it.",
         ],
       },
       {
         heading: "Security Risks of Unknown APK Files",
         paragraphs: [
-          "Installing APK files from unfamiliar sources can expose your phone to several risks.",
+          'Installing APK files from unfamiliar sources can expose your phone to several risks, including <a href="/blogs/duolingo-apk-not-installing">Duolingo APK installation errors</a> when files are damaged or mismatched.',
         ],
         image: {
           src: "/blog15/Android%20APK%20Security%20Warning.webp",
@@ -2033,7 +2047,7 @@ export const blogs = [
       {
         heading: "How to Check an APK Before Installing It",
         paragraphs: [
-          "Before installing a downloaded file, follow these basic checks. A clean scan can reduce uncertainty, but it cannot guarantee that an APK is completely safe. Different security tools may also produce different results.",
+          'Before installing a downloaded file, follow these basic checks and rely on trusted channels such as <a href="/blogs/update-duolingo-apk">How to Update Duolingo APK</a> when moving to a newer build. A clean scan can reduce uncertainty, but it cannot guarantee that an APK is completely safe. Different security tools may also produce different results.',
         ],
         bullets: [
           "Download from a source you trust.",
@@ -2073,7 +2087,7 @@ export const blogs = [
         heading: "Official APK vs Modified APK: Safety Differences",
         paragraphs: [
           "An official application is distributed through authorized channels and receives updates from its developer. A modified APK is changed by a third party and may not have the same security checks or update support.",
-          "The main concern with modified files is that you cannot automatically know what has been changed. A familiar app name or interface does not prove that its code is safe. For account security and reliable updates, the official Duolingo app is the safer option.",
+          'The main concern with modified files is that you cannot automatically know what has been changed—read our breakdown of <a href="/blogs/duolingo-mod-apk-features">Duolingo MOD APK limitations</a> before trusting any unofficial build. A familiar app name or interface does not prove that its code is safe. For account security and reliable updates, the official Duolingo app is the safer option.',
         ],
       },
       {

@@ -1,10 +1,29 @@
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
+const PAGE_URL = "https://duolingoplus.net/privacy-policy";
+
 export const metadata = {
-  title: "Privacy Policy | DuolingoPlus.net",
+  title: "Privacy Policy",
   description:
     "We respect your privacy and aim to protect the information collected when you visit our website.",
+  alternates: {
+    canonical: PAGE_URL,
+  },
+  openGraph: {
+    title: "Privacy Policy | DuolingoPlus.net",
+    description:
+      "We respect your privacy and aim to protect the information collected when you visit our website.",
+    url: PAGE_URL,
+    siteName: "Duolingo Plus Guide",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | DuolingoPlus.net",
+    description:
+      "We respect your privacy and aim to protect the information collected when you visit our website.",
+  },
 };
 
 const collectedInfo = [
@@ -23,7 +42,7 @@ export default function PrivacyPolicyPage() {
           Privacy <span className="text-[#58CC02]">Policy</span>
         </h1>
 
-        <div className="mt-6 rounded-lg border border-[#58CC02]/35 bg-white/85 p-6 text-left ring-1 ring-[#58CC02]/15 backdrop-blur-md sm:p-8">
+        <div className="mt-6 rounded-none border border-[#58CC02]/35 bg-white/85 p-6 text-left ring-1 ring-[#58CC02]/15 backdrop-blur-md sm:p-8">
           <p className="text-[14.5px] leading-[1.8] text-[#5C5B58]">
             We respect your privacy and aim to protect the information collected
             when you visit our website.
@@ -40,7 +59,7 @@ export default function PrivacyPolicyPage() {
             <ul className="mt-3.5 space-y-2 text-[14.5px] leading-[1.75] text-[#3E433B]">
               {collectedInfo.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
-                  <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#58CC02]" />
+                  <span className="mt-2.5 h-1.5 w-1.5 shrink-0 bg-[#58CC02]" />
                   <span>{item}</span>
                 </li>
               ))}
